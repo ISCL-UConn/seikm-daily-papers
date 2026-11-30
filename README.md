@@ -17,45 +17,58 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — November 26, 2026
+### Latest issue — November 30, 2026
 
-**48** new papers across **6** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-11-26.md)
+**60** new papers across **8** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-11-30.md)
 
-**Informatics for Design and Manufacturing** (14)
+**Systems Engineering and Complex Systems** (2)
 
-- [Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation](https://arxiv.org/abs/2611.34870)
-- [Controllable CAD Generation and Interactive Editing of Fluid Rotors](https://arxiv.org/abs/2611.33617)
-- [CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation](https://arxiv.org/abs/2611.33497)
-- _…11 more_
+- [Mars Sample Recovery Helicopter Aerial Mode Commander Design Using Executable Models](https://arxiv.org/abs/2611.35189)
+- [Reinforcement Learning for Spacecraft and Space-Mission Autonomy: Architectures, Applications, Deployment Challenges, and Future Perspectives](https://arxiv.org/abs/2611.35999)
+
+**Informatics for Design and Manufacturing** (13)
+
+- [Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes](https://arxiv.org/abs/2611.35363)
+- [Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models](https://arxiv.org/abs/2611.37204)
+- [CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation](https://arxiv.org/abs/2611.37262)
+- _…10 more_
 
 **Design, Simulation and Optimization for Advanced Manufacturing** (2)
 
-- [LLM-coupled interpretable tool wear monitoring with multi-evidence reasoning in CNC machining](https://arxiv.org/abs/2611.34270)
-- [When High Capacity Becomes Undeployable: Pore-Filling Constraints for Multi-Objective Optimization of Direct Air Capture Sorbents](https://arxiv.org/abs/2611.34154)
+- [Finite-Element Analysis of MOF-Coated SAW Devices for Methane and Nitrous Oxide Sensing](https://arxiv.org/abs/2611.36323)
+- [Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools](https://arxiv.org/abs/2611.37276)
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (2)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (12)
 
-- [On Utilization of Edge-AI for condition monitoring towards predictive maintenance: A use case in dairy processing using explainable AI](https://arxiv.org/abs/2611.34563)
-- [Decision-Focused Learning for Multistage Stochastic Programs, with Application to Power Network Repair Scheduling](https://arxiv.org/abs/2611.34419)
+- [Digital Twin-Enabled Sim-to-Real Reinforcement Learning for Linear and Multi-Level Analog Memristor Programming](https://arxiv.org/abs/2611.36947)
+- [RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction](https://arxiv.org/abs/2611.36076)
+- [Continual Test-Time learning in Supply Chain](https://arxiv.org/abs/2611.37206)
+- _…9 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (14)
+**Engineering Knowledge and Physics-Informed AI/ML** (12)
 
-- [FokasNets: Completing missing boundary data in Physics-Informed Neural Networks and Operators via the Global Relation](https://arxiv.org/abs/2611.33549)
-- [Global Convergence of Second-Order Methods for Physics-Informed Neural Networks in the Overparameterized Limit](https://arxiv.org/abs/2611.34452)
-- [Data-free continuous-time physics-informed neural networks for vortex shedding: a consistent pressure across time windows](https://arxiv.org/abs/2611.33489)
-- _…11 more_
+- [Structure Before Strength: Physics-Informed Reference Eikonal Learning for High-Frequency Radio Map Construction](https://arxiv.org/abs/2611.37428)
+- [Corleone.jl: A modular shooting framework for dynamic optimization and scientific machine learning in Julia](https://arxiv.org/abs/2611.37068)
+- [Physics-Informed Optimal Control by Control-Only Supervision with Error Guarantees on Value and Policy](https://arxiv.org/abs/2611.37139)
+- _…9 more_
 
-**Emerging Topics in SEIKM** (14)
+**Systems Design** (1)
 
-- [Best-of-N Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models](https://arxiv.org/abs/2611.33398)
-- [LUDIUS: A Benchmark for Embodied Social Intelligence in Everyday Human-Robot Interactions](https://arxiv.org/abs/2611.34328)
-- [Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538)
-- _…11 more_
+- [RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware](https://arxiv.org/abs/2611.35798)
 
-**SEIKM General** (2)
+**Emerging Topics in SEIKM** (12)
 
-- [FlashProve-Next: Verifiable Inference for Production LLM APIs](https://arxiv.org/abs/2611.33741)
-- [MVDC Power Cables for Future Wide-Body All-Electric Aircraft: A Research Journey from System-Level Requirements to Modeling, Design, Fabrication, and Testing](https://arxiv.org/abs/2611.33410)
+- [CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](https://arxiv.org/abs/2611.37948)
+- [Earth to Moon Bilateral Teleoperation for Lunar Assembly: A Unified Framework for Shared Autonomy, Skill Learning, and Telepresence](https://arxiv.org/abs/2611.37248)
+- [What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models](https://arxiv.org/abs/2611.35605)
+- _…9 more_
+
+**SEIKM General** (6)
+
+- [MatExtractBench: An Entity-Conditioned Document-Level Parameter Extraction Benchmark for Materials Science Literature](https://arxiv.org/abs/2611.37366)
+- [Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation](https://arxiv.org/abs/2611.37099)
+- [Hotspot-Aware Evolutionary Cold Plate for Pouch-Cell Thermal Management: Design and Experimental Validation](https://arxiv.org/abs/2611.36821)
+- _…3 more_
 
 <!-- SEIKM:LATEST:END -->
 
