@@ -17,57 +17,54 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — November 30, 2026
+### Latest issue — December 2, 2026
 
-**60** new papers across **8** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-11-30.md)
+**58** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-02.md)
 
-**Systems Engineering and Complex Systems** (2)
+**Informatics for Design and Manufacturing** (14)
 
-- [Mars Sample Recovery Helicopter Aerial Mode Commander Design Using Executable Models](https://arxiv.org/abs/2611.35189)
-- [Reinforcement Learning for Spacecraft and Space-Mission Autonomy: Architectures, Applications, Deployment Challenges, and Future Perspectives](https://arxiv.org/abs/2611.35999)
+- [NeXus as a Community Standard for Data Interoperability in Experimental Materials Science](https://arxiv.org/abs/2612.02200)
+- [From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction](https://arxiv.org/abs/2612.01462)
+- [GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution](https://arxiv.org/abs/2612.00323)
+- _…11 more_
 
-**Informatics for Design and Manufacturing** (13)
+**Design, Simulation and Optimization for Advanced Manufacturing** (5)
 
-- [Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes](https://arxiv.org/abs/2611.35363)
-- [Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models](https://arxiv.org/abs/2611.37204)
-- [CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation](https://arxiv.org/abs/2611.37262)
-- _…10 more_
+- [Transmission Topology Optimization: Recent Advances and Future Perspectives](https://arxiv.org/abs/2612.01007)
+- [Thermomechanical Analysis of Phase Change Material Based Photonic Structures](https://arxiv.org/abs/2612.00602)
+- [Design Optimization of Fixed-Configuration Fully Actuated Multirotors](https://arxiv.org/abs/2612.01240)
+- _…2 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (2)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (6)
 
-- [Finite-Element Analysis of MOF-Coated SAW Devices for Methane and Nitrous Oxide Sensing](https://arxiv.org/abs/2611.36323)
-- [Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools](https://arxiv.org/abs/2611.37276)
-
-**Digital Twins, Manufacturing Systems, and Supply Chains** (12)
-
-- [Digital Twin-Enabled Sim-to-Real Reinforcement Learning for Linear and Multi-Level Analog Memristor Programming](https://arxiv.org/abs/2611.36947)
-- [RULix: A Synthetically Pretrained Foundation Model for Remaining Useful Life Prediction](https://arxiv.org/abs/2611.36076)
-- [Continual Test-Time learning in Supply Chain](https://arxiv.org/abs/2611.37206)
-- _…9 more_
+- [QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconducting Quantum Processors](https://arxiv.org/abs/2612.00700)
+- [Joint SAGIN Resource Allocation and Multi-Agent Path Finding for Digital-Twin-Supported Remote Robotic Applications](https://arxiv.org/abs/2612.01788)
+- [A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering](https://arxiv.org/abs/2612.00095)
+- _…3 more_
 
 **Engineering Knowledge and Physics-Informed AI/ML** (12)
 
-- [Structure Before Strength: Physics-Informed Reference Eikonal Learning for High-Frequency Radio Map Construction](https://arxiv.org/abs/2611.37428)
-- [Corleone.jl: A modular shooting framework for dynamic optimization and scientific machine learning in Julia](https://arxiv.org/abs/2611.37068)
-- [Physics-Informed Optimal Control by Control-Only Supervision with Error Guarantees on Value and Policy](https://arxiv.org/abs/2611.37139)
+- [Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks](https://arxiv.org/abs/2611.34755)
+- [A Learnable Interpolant Flow Sampling Method for Physics-Informed Neural Networks](https://arxiv.org/abs/2612.00900)
+- [Operator Learning for Data Assimilation and Unique Continuation in PDEs](https://arxiv.org/abs/2612.02102)
 - _…9 more_
 
 **Systems Design** (1)
 
-- [RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware](https://arxiv.org/abs/2611.35798)
+- [Design Contracts For Networked Automation Systems Co-design](https://arxiv.org/abs/1507.05991)
 
-**Emerging Topics in SEIKM** (12)
+**Emerging Topics in SEIKM** (14)
 
-- [CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](https://arxiv.org/abs/2611.37948)
-- [Earth to Moon Bilateral Teleoperation for Lunar Assembly: A Unified Framework for Shared Autonomy, Skill Learning, and Telepresence](https://arxiv.org/abs/2611.37248)
-- [What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models](https://arxiv.org/abs/2611.35605)
-- _…9 more_
+- [Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation](https://arxiv.org/abs/2612.00636)
+- [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](https://arxiv.org/abs/2612.02385)
+- [Validity Matters: Few-Shot Adaptive Curation of Simulation Trajectories for Sim-to-Real Robot Imitation Learning](https://arxiv.org/abs/2612.01738)
+- _…11 more_
 
 **SEIKM General** (6)
 
-- [MatExtractBench: An Entity-Conditioned Document-Level Parameter Extraction Benchmark for Materials Science Literature](https://arxiv.org/abs/2611.37366)
-- [Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation](https://arxiv.org/abs/2611.37099)
-- [Hotspot-Aware Evolutionary Cold Plate for Pouch-Cell Thermal Management: Design and Experimental Validation](https://arxiv.org/abs/2611.36821)
+- [Spatiotemporal Learning of Microstructure Evolution in Coupled Phase-Field Systems from Partial Physical State Observations](https://arxiv.org/abs/2612.00201)
+- [Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study](https://arxiv.org/abs/2612.02273)
+- [Feasibility-Aware Hybrid Quantum Optimization for Engineering Coverage Problems: A Unified Set Covering and Dominating Set Framework](https://arxiv.org/abs/2612.00353)
 - _…3 more_
 
 <!-- SEIKM:LATEST:END -->
