@@ -17,55 +17,55 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 2, 2026
+### Latest issue — December 3, 2026
 
-**58** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-02.md)
+**54** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-03.md)
+
+**Systems Engineering and Complex Systems** (1)
+
+- [AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs](https://arxiv.org/abs/2612.03065)
 
 **Informatics for Design and Manufacturing** (14)
 
-- [NeXus as a Community Standard for Data Interoperability in Experimental Materials Science](https://arxiv.org/abs/2612.02200)
-- [From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction](https://arxiv.org/abs/2612.01462)
-- [GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution](https://arxiv.org/abs/2612.00323)
+- [BRepFacetGen: Reverse Engineering B-Reps By Generative Face Segmentation](https://arxiv.org/abs/2612.03899)
+- [Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs](https://arxiv.org/abs/2612.02922)
+- [PrimAsm: A Benchmark and Learning Framework for Primitive Geometric Constraint Prediction in CAD Assembly](https://arxiv.org/abs/2612.03120)
 - _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (5)
+**Design, Simulation and Optimization for Advanced Manufacturing** (4)
 
-- [Transmission Topology Optimization: Recent Advances and Future Perspectives](https://arxiv.org/abs/2612.01007)
-- [Thermomechanical Analysis of Phase Change Material Based Photonic Structures](https://arxiv.org/abs/2612.00602)
-- [Design Optimization of Fixed-Configuration Fully Actuated Multirotors](https://arxiv.org/abs/2612.01240)
-- _…2 more_
+- [Predictive-reactive digital twin for thermal-aware scheduling in multi-part wire arc additive manufacturing](https://arxiv.org/abs/2612.04040)
+- [Agentic Discovery of Mechanical Metamaterials via Symmetry-aware Spline Representations](https://arxiv.org/abs/2612.03403)
+- [Fabrication-constrained design of beam-riding nanophotonic lightsails](https://arxiv.org/abs/2612.04340)
+- _…1 more_
 
 **Digital Twins, Manufacturing Systems, and Supply Chains** (6)
 
-- [QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconducting Quantum Processors](https://arxiv.org/abs/2612.00700)
-- [Joint SAGIN Resource Allocation and Multi-Agent Path Finding for Digital-Twin-Supported Remote Robotic Applications](https://arxiv.org/abs/2612.01788)
-- [A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering](https://arxiv.org/abs/2612.00095)
+- [Toward Explainable Causal Digital Twins for Task-Oriented RAN Optimization](https://arxiv.org/abs/2612.03535)
+- [A Staged Framework for National-Scale Supplier Selection in Freight Agent-Based Models](https://arxiv.org/abs/2612.02654)
+- [Joint Information Freshness and Energy Optimization in Energy-Harvesting Digital Twin Networks](https://arxiv.org/abs/2612.03501)
 - _…3 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (12)
+**Engineering Knowledge and Physics-Informed AI/ML** (8)
 
-- [Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks](https://arxiv.org/abs/2611.34755)
-- [A Learnable Interpolant Flow Sampling Method for Physics-Informed Neural Networks](https://arxiv.org/abs/2612.00900)
-- [Operator Learning for Data Assimilation and Unique Continuation in PDEs](https://arxiv.org/abs/2612.02102)
-- _…9 more_
-
-**Systems Design** (1)
-
-- [Design Contracts For Networked Automation Systems Co-design](https://arxiv.org/abs/1507.05991)
+- [What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization](https://arxiv.org/abs/2612.03173)
+- [Physics-Guided Moment Estimation Adaptive Weighting Learning for Heterogeneous Field Reconstruction](https://arxiv.org/abs/2612.03349)
+- [Iterative Physics-Informed Corrections for PDE Solving](https://arxiv.org/abs/2612.03113)
+- _…5 more_
 
 **Emerging Topics in SEIKM** (14)
 
-- [Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation](https://arxiv.org/abs/2612.00636)
-- [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](https://arxiv.org/abs/2612.02385)
-- [Validity Matters: Few-Shot Adaptive Curation of Simulation Trajectories for Sim-to-Real Robot Imitation Learning](https://arxiv.org/abs/2612.01738)
+- [WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning](https://arxiv.org/abs/2612.03667)
+- [AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2612.03209)
+- [RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models](https://arxiv.org/abs/2612.03293)
 - _…11 more_
 
-**SEIKM General** (6)
+**SEIKM General** (7)
 
-- [Spatiotemporal Learning of Microstructure Evolution in Coupled Phase-Field Systems from Partial Physical State Observations](https://arxiv.org/abs/2612.00201)
-- [Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study](https://arxiv.org/abs/2612.02273)
-- [Feasibility-Aware Hybrid Quantum Optimization for Engineering Coverage Problems: A Unified Set Covering and Dominating Set Framework](https://arxiv.org/abs/2612.00353)
-- _…3 more_
+- [Differentiable coercivity for microstructure optimization and the bifurcations of magnetic textures](https://arxiv.org/abs/2612.02899)
+- [A microstructure-informed continuum model for nonlinear resonant dynamics and slow recovery in granular rock](https://arxiv.org/abs/2612.04299)
+- [Multi-domain Local Learning in Physical Networks from Excess Entropy Production](https://arxiv.org/abs/2612.03459)
+- _…4 more_
 
 <!-- SEIKM:LATEST:END -->
 
