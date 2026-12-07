@@ -17,55 +17,48 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 4, 2026
+### Latest issue — December 7, 2026
 
-**52** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-04.md)
+**51** new papers across **6** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-07.md)
 
 **Informatics for Design and Manufacturing** (14)
 
-- [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](https://arxiv.org/abs/2612.06015)
-- [Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning](https://arxiv.org/abs/2612.05414)
-- [A Neuro-Symbolic Framework for Knowledge Graph Construction from Text](https://arxiv.org/abs/2612.04731)
+- [An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision](https://arxiv.org/abs/2612.07933)
+- [TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift](https://arxiv.org/abs/2612.06351)
+- [AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling](https://arxiv.org/abs/2612.07180)
 - _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (2)
+**Design, Simulation and Optimization for Advanced Manufacturing** (4)
 
-- [Micromechanical Modeling of Thermally Induced Residual Stresses in Sintered Nd-Fe-B Magnets](https://arxiv.org/abs/2612.05273)
-- [3D Printing of Crystalline Silicon Nanostructures](https://arxiv.org/abs/2612.05706)
+- [Thermal-fluid modeling and defect criteria for porosity prediction in laser powder bed fusion](https://arxiv.org/abs/2612.06987)
+- [Modeling Macrosegregation in Dissimilar-Metal Welding and Additive Manufacturing with CALPHAD Thermodynamics](https://arxiv.org/abs/2612.06976)
+- [A density-bridged level-set framework for smooth-boundary topology optimization](https://arxiv.org/abs/2612.07382)
+- _…1 more_
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (8)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (6)
 
-- [Learning a Unified Policy for Flexible Job-Shop Scheduling With Composable Timing Rules](https://arxiv.org/abs/2612.05285)
-- [A Multilayer Network Analytics Framework for Assessing Structural Vulnerability in Supply Chains](https://arxiv.org/abs/2612.03692)
-- [Robust Site-Specific Learning for Cellular Positioning Using Digital Twins](https://arxiv.org/abs/2612.04913)
-- _…5 more_
-
-**Engineering Knowledge and Physics-Informed AI/ML** (6)
-
-- [ABRAgent: An Autonomous Battery Research Agent for Evidence-Grounded Design and Physics-Guided Evaluation](https://arxiv.org/abs/2612.05305)
-- [Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage](https://arxiv.org/abs/2612.06178)
-- [Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks](https://arxiv.org/abs/2612.05493)
+- [Sensitivity-aware Digital Twins for CO2 Plume Monitoring under Rock-Physics Uncertainty](https://arxiv.org/abs/2612.06660)
+- [A reduced-order physical digital twin of an HTST pasteurization pilot plant for industrial maintenance and control training: experimental identification and fault detection with automatic shutdown](https://arxiv.org/abs/2612.07605)
+- [HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem](https://arxiv.org/abs/2612.06748)
 - _…3 more_
 
-**Systems Design** (3)
+**Engineering Knowledge and Physics-Informed AI/ML** (13)
 
-- [Agentic Aerospace Engineering Design Case Study Using GenAI Workbench](https://arxiv.org/abs/2612.04639)
-- [CoPlan: Interactive Floorplan Co-Design with Structured Spatial Reasoning and Adaptive Memory](https://arxiv.org/abs/2612.05197)
-- [Language to Co-Design (L2D): Towards Self Evolving Robots](https://arxiv.org/abs/2612.06259)
+- [Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime](https://arxiv.org/abs/2612.06590)
+- [Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction](https://arxiv.org/abs/2612.07765)
+- [Just-in-Time Physics Adaptation: Regime-Adaptive PINNs](https://arxiv.org/abs/2612.07495)
+- _…10 more_
 
-**Emerging Topics in SEIKM** (14)
+**Emerging Topics in SEIKM** (13)
 
-- [A Scoping Review of State-of-the-Art Industrial Use Cases, Hardware Platforms, and Reproducibility of Quadruped Robots](https://arxiv.org/abs/2612.05736)
-- [DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning](https://arxiv.org/abs/2612.05756)
-- [StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation](https://arxiv.org/abs/2612.05221)
-- _…11 more_
+- [EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016)
+- [STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning](https://arxiv.org/abs/2612.07222)
+- [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450)
+- _…10 more_
 
-**SEIKM General** (5)
+**SEIKM General** (1)
 
-- [Microstructure-Engineered High-Energy Cathode Materials from Earth-Abundant Metals](https://arxiv.org/abs/2612.05451)
-- [The Transition Metal Oxide Nanogenerator Landscape: Materials, Mechanisms, and Applications](https://arxiv.org/abs/2612.05139)
-- [Papersmith: Agent Tutors and Workspace Orchestration for Researcher-Led Scientific Paper Production](https://arxiv.org/abs/2612.04686)
-- _…2 more_
+- [Machine learning aided material design, A deterministic and bayesian algorithm fusion](https://arxiv.org/abs/2612.07096)
 
 <!-- SEIKM:LATEST:END -->
 
