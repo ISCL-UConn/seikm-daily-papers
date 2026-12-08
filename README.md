@@ -17,48 +17,58 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 7, 2026
+### Latest issue — December 8, 2026
 
-**51** new papers across **6** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-07.md)
+**60** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-08.md)
 
-**Informatics for Design and Manufacturing** (14)
+**Informatics for Design and Manufacturing** (10)
 
-- [An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision](https://arxiv.org/abs/2612.07933)
-- [TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift](https://arxiv.org/abs/2612.06351)
-- [AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling](https://arxiv.org/abs/2612.07180)
-- _…11 more_
+- [SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities](https://arxiv.org/abs/2612.09474)
+- [CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754)
+- [Interpretable Multi-Modal 3D CAD Retrieval with Symmetric Chamfer Contour Reranking](https://arxiv.org/abs/2612.08818)
+- _…7 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (4)
+**Design, Simulation and Optimization for Advanced Manufacturing** (7)
 
-- [Thermal-fluid modeling and defect criteria for porosity prediction in laser powder bed fusion](https://arxiv.org/abs/2612.06987)
-- [Modeling Macrosegregation in Dissimilar-Metal Welding and Additive Manufacturing with CALPHAD Thermodynamics](https://arxiv.org/abs/2612.06976)
-- [A density-bridged level-set framework for smooth-boundary topology optimization](https://arxiv.org/abs/2612.07382)
+- [Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics](https://arxiv.org/abs/2612.08031)
+- [PAIG-Net: A Physics-Audited Interpretable Graph Neural Network for Spatiotemporal Thermomechanical Field Prediction in LPBF-Related Laser Scanning](https://arxiv.org/abs/2612.08859)
+- [GeoFEM-Bench: benchmarkingAI agents on geotechnical finite element analysis](https://arxiv.org/abs/2612.09252)
+- _…4 more_
+
+**Digital Twins, Manufacturing Systems, and Supply Chains** (9)
+
+- [Local Correction Mitigates Neural Constructive Suboptimality in Flexible Job-Shop Scheduling](https://arxiv.org/abs/2612.11039)
+- [Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption](https://arxiv.org/abs/2612.08262)
+- [Bridging the Reality Gap: Automated Co-Evolution of Industrial Digital Twins Using Virtual Commissioning System Models](https://arxiv.org/abs/2612.08985)
+- _…6 more_
+
+**Engineering Knowledge and Physics-Informed AI/ML** (10)
+
+- [MoE-DeepMONet: A mixture-of-experts deep operator network for multi-operator learning of partial differential equations with conformalized uncertainty quantification](https://arxiv.org/abs/2612.10672)
+- [Physics-Informed Neural Networks for Field-Scale Groundwater Flow in Heterogeneous Aquifers: Multi-Scale Fourier Features and a Head-Stream Function Formulation](https://arxiv.org/abs/2612.08706)
+- [VFNO: A Tensorized Volterra-Fourier Framework for Nonlinear Neural Operator Learning](https://arxiv.org/abs/2612.11041)
+- _…7 more_
+
+**Systems Design** (4)
+
+- [MFL-HLS: Multi-Fidelity Learning for GNN-Based Quality-of-Result Prediction and Design Space Exploration in High-Level Synthesis](https://arxiv.org/abs/2612.10283)
+- [Attributing Steering Outcomes: How Concept Selection Changes Method Comparisons](https://arxiv.org/abs/2612.09615)
+- [RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design](https://arxiv.org/abs/2612.11103)
 - _…1 more_
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (6)
+**Emerging Topics in SEIKM** (10)
 
-- [Sensitivity-aware Digital Twins for CO2 Plume Monitoring under Rock-Physics Uncertainty](https://arxiv.org/abs/2612.06660)
-- [A reduced-order physical digital twin of an HTST pasteurization pilot plant for industrial maintenance and control training: experimental identification and fault detection with automatic shutdown](https://arxiv.org/abs/2612.07605)
-- [HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem](https://arxiv.org/abs/2612.06748)
-- _…3 more_
+- [SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation](https://arxiv.org/abs/2612.11628)
+- [Who Controls What in Human-Robot Manipulation? A Framework and Study of Shared Control](https://arxiv.org/abs/2612.09240)
+- ["The Robot Was Listening to Me": Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration](https://arxiv.org/abs/2612.09151)
+- _…7 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (13)
+**SEIKM General** (10)
 
-- [Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime](https://arxiv.org/abs/2612.06590)
-- [Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction](https://arxiv.org/abs/2612.07765)
-- [Just-in-Time Physics Adaptation: Regime-Adaptive PINNs](https://arxiv.org/abs/2612.07495)
-- _…10 more_
-
-**Emerging Topics in SEIKM** (13)
-
-- [EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016)
-- [STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning](https://arxiv.org/abs/2612.07222)
-- [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](https://arxiv.org/abs/2612.07450)
-- _…10 more_
-
-**SEIKM General** (1)
-
-- [Machine learning aided material design, A deterministic and bayesian algorithm fusion](https://arxiv.org/abs/2612.07096)
+- [Secure Cyber-Physical Systems against Intent-Inference Attacks](https://arxiv.org/abs/2612.10617)
+- [Bridging Precision and Scalability in Van der Waals Assembly Engineering via Lens-Enhanced Optical Transfer](https://arxiv.org/abs/2612.08347)
+- [A differentiable, coupled finite-strain homogenisation framework for magnetorheological elastomer composites](https://arxiv.org/abs/2612.11261)
+- _…7 more_
 
 <!-- SEIKM:LATEST:END -->
 
