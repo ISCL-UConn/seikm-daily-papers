@@ -17,58 +17,56 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 8, 2026
+### Latest issue — December 10, 2026
 
-**60** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-08.md)
+**60** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-10.md)
 
-**Informatics for Design and Manufacturing** (10)
+**Informatics for Design and Manufacturing** (14)
 
-- [SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities](https://arxiv.org/abs/2612.09474)
-- [CADeau: Multimodal Generation of CAD Models from Text and Images](https://arxiv.org/abs/2612.10754)
-- [Interpretable Multi-Modal 3D CAD Retrieval with Symmetric Chamfer Contour Reranking](https://arxiv.org/abs/2612.08818)
-- _…7 more_
+- [Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG](https://arxiv.org/abs/2612.11788)
+- [UniCon: Unified Constraint Set Learning for Parametric CAD Assembly](https://arxiv.org/abs/2612.12676)
+- [Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning](https://arxiv.org/abs/2612.13060)
+- _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (7)
+**Design, Simulation and Optimization for Advanced Manufacturing** (4)
 
-- [Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics](https://arxiv.org/abs/2612.08031)
-- [PAIG-Net: A Physics-Audited Interpretable Graph Neural Network for Spatiotemporal Thermomechanical Field Prediction in LPBF-Related Laser Scanning](https://arxiv.org/abs/2612.08859)
-- [GeoFEM-Bench: benchmarkingAI agents on geotechnical finite element analysis](https://arxiv.org/abs/2612.09252)
-- _…4 more_
-
-**Digital Twins, Manufacturing Systems, and Supply Chains** (9)
-
-- [Local Correction Mitigates Neural Constructive Suboptimality in Flexible Job-Shop Scheduling](https://arxiv.org/abs/2612.11039)
-- [Encrypted-State Supervisory Control of Production Systems via Partially Homomorphic Encryption](https://arxiv.org/abs/2612.08262)
-- [Bridging the Reality Gap: Automated Co-Evolution of Industrial Digital Twins Using Virtual Commissioning System Models](https://arxiv.org/abs/2612.08985)
-- _…6 more_
-
-**Engineering Knowledge and Physics-Informed AI/ML** (10)
-
-- [MoE-DeepMONet: A mixture-of-experts deep operator network for multi-operator learning of partial differential equations with conformalized uncertainty quantification](https://arxiv.org/abs/2612.10672)
-- [Physics-Informed Neural Networks for Field-Scale Groundwater Flow in Heterogeneous Aquifers: Multi-Scale Fourier Features and a Head-Stream Function Formulation](https://arxiv.org/abs/2612.08706)
-- [VFNO: A Tensorized Volterra-Fourier Framework for Nonlinear Neural Operator Learning](https://arxiv.org/abs/2612.11041)
-- _…7 more_
-
-**Systems Design** (4)
-
-- [MFL-HLS: Multi-Fidelity Learning for GNN-Based Quality-of-Result Prediction and Design Space Exploration in High-Level Synthesis](https://arxiv.org/abs/2612.10283)
-- [Attributing Steering Outcomes: How Concept Selection Changes Method Comparisons](https://arxiv.org/abs/2612.09615)
-- [RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design](https://arxiv.org/abs/2612.11103)
+- [OpenWAAM: an Open-Source Framework Linking Melt-Pool Physics, Part-Scale Thermal History and Robot Motion for Wire Arc Additive Manufacturing](https://arxiv.org/abs/2612.12145)
+- [Mathematical and AI-Driven Methods for Bead Geometry Prediction in Additive Manufacturing and Cladding](https://arxiv.org/abs/2612.13327)
+- [STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks](https://arxiv.org/abs/2612.11738)
 - _…1 more_
 
-**Emerging Topics in SEIKM** (10)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (6)
 
-- [SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation](https://arxiv.org/abs/2612.11628)
-- [Who Controls What in Human-Robot Manipulation? A Framework and Study of Shared Control](https://arxiv.org/abs/2612.09240)
-- ["The Robot Was Listening to Me": Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration](https://arxiv.org/abs/2612.09151)
-- _…7 more_
+- [Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds](https://arxiv.org/abs/2612.13520)
+- [Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin](https://arxiv.org/abs/2612.12095)
+- [Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design](https://arxiv.org/abs/2612.11831)
+- _…3 more_
 
-**SEIKM General** (10)
+**Engineering Knowledge and Physics-Informed AI/ML** (14)
 
-- [Secure Cyber-Physical Systems against Intent-Inference Attacks](https://arxiv.org/abs/2612.10617)
-- [Bridging Precision and Scalability in Van der Waals Assembly Engineering via Lens-Enhanced Optical Transfer](https://arxiv.org/abs/2612.08347)
-- [A differentiable, coupled finite-strain homogenisation framework for magnetorheological elastomer composites](https://arxiv.org/abs/2612.11261)
-- _…7 more_
+- [Physics-Informed Neural Networks for Hybrid Dynamical Systems: Inversion, Surrogate Modeling, and Error Bounds](https://arxiv.org/abs/2612.11990)
+- [Fast and Physically Validated Fourier Neural Operator Surrogate for Skyrmion Breathing Dynamics](https://arxiv.org/abs/2612.12522)
+- [An End-to-End Pipeline for CAE Surrogates: Out-of-Distribution Detection, Uncertainty Quantification and Transfer Learning on SimJEB and DeepJEB](https://arxiv.org/abs/2612.12282)
+- _…11 more_
+
+**Systems Design** (2)
+
+- [Composition-coded two-line detection at 1310 and 1550 nm: design theory, benchmarks and the conditions for a thin-film TlBi(S₁₋xSe_x)₂ pixel pair](https://arxiv.org/abs/2612.13166)
+- [Surface Mesh Deformation for Large-Scale Multidisciplinary Design Optimization of Aircraft Concepts](https://arxiv.org/abs/2612.11967)
+
+**Emerging Topics in SEIKM** (14)
+
+- [PhaseTex: Phase-Guided Multi-View Texture Attacks on Vision-Language-Action Models](https://arxiv.org/abs/2612.12638)
+- [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645)
+- [GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](https://arxiv.org/abs/2612.13192)
+- _…11 more_
+
+**SEIKM General** (6)
+
+- [Cyber-Physical Resilience Planning of EV Fast Charging Feeders with Distributed BESS Adequacy under Control Latency and Readiness Requirements](https://arxiv.org/abs/2612.13447)
+- [Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent](https://arxiv.org/abs/2612.11850)
+- [ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data](https://arxiv.org/abs/2612.11780)
+- _…3 more_
 
 <!-- SEIKM:LATEST:END -->
 
