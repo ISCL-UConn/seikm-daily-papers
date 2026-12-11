@@ -17,56 +17,53 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 10, 2026
+### Latest issue — December 11, 2026
 
-**60** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-10.md)
+**52** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-11.md)
 
 **Informatics for Design and Manufacturing** (14)
 
-- [Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG](https://arxiv.org/abs/2612.11788)
-- [UniCon: Unified Constraint Set Learning for Parametric CAD Assembly](https://arxiv.org/abs/2612.12676)
-- [Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning](https://arxiv.org/abs/2612.13060)
+- [DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation](https://arxiv.org/abs/2612.15364)
+- [GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding](https://arxiv.org/abs/2612.14382)
+- [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](https://arxiv.org/abs/2612.14537)
 - _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (4)
+**Design, Simulation and Optimization for Advanced Manufacturing** (2)
 
-- [OpenWAAM: an Open-Source Framework Linking Melt-Pool Physics, Part-Scale Thermal History and Robot Motion for Wire Arc Additive Manufacturing](https://arxiv.org/abs/2612.12145)
-- [Mathematical and AI-Driven Methods for Bead Geometry Prediction in Additive Manufacturing and Cladding](https://arxiv.org/abs/2612.13327)
-- [STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks](https://arxiv.org/abs/2612.11738)
-- _…1 more_
+- [Transient topology optimization with first-order equivalent static loads via approximate direct sensitivity analysis](https://arxiv.org/abs/2612.14532)
+- [DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation](https://arxiv.org/abs/2612.13879)
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (6)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (3)
 
-- [Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds](https://arxiv.org/abs/2612.13520)
-- [Rehearse, Then Act: Safe, Constrained Long-Horizon Manipulation with a Digital Twin](https://arxiv.org/abs/2612.12095)
-- [Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design](https://arxiv.org/abs/2612.11831)
-- _…3 more_
+- [Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System](https://arxiv.org/abs/2612.14604)
+- [GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks](https://arxiv.org/abs/2612.15355)
+- [ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation](https://arxiv.org/abs/2612.14428)
 
-**Engineering Knowledge and Physics-Informed AI/ML** (14)
+**Engineering Knowledge and Physics-Informed AI/ML** (12)
 
-- [Physics-Informed Neural Networks for Hybrid Dynamical Systems: Inversion, Surrogate Modeling, and Error Bounds](https://arxiv.org/abs/2612.11990)
-- [Fast and Physically Validated Fourier Neural Operator Surrogate for Skyrmion Breathing Dynamics](https://arxiv.org/abs/2612.12522)
-- [An End-to-End Pipeline for CAE Surrogates: Out-of-Distribution Detection, Uncertainty Quantification and Transfer Learning on SimJEB and DeepJEB](https://arxiv.org/abs/2612.12282)
-- _…11 more_
+- [Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning](https://arxiv.org/abs/2612.14753)
+- [Market-Merit-Preserving Control Selection for AC Optimal Power Flow Using Explainable and Physics-Informed Graph Neural Networks](https://arxiv.org/abs/2612.14794)
+- [RAM-i-DEQ: Physics-Informed Warm-Starting of Deep Equilibrium Models for Accelerated MRI Reconstruction](https://arxiv.org/abs/2612.14418)
+- _…9 more_
 
 **Systems Design** (2)
 
-- [Composition-coded two-line detection at 1310 and 1550 nm: design theory, benchmarks and the conditions for a thin-film TlBi(S₁₋xSe_x)₂ pixel pair](https://arxiv.org/abs/2612.13166)
-- [Surface Mesh Deformation for Large-Scale Multidisciplinary Design Optimization of Aircraft Concepts](https://arxiv.org/abs/2612.11967)
+- [Conceptual Design and Mathematical Modelling of a Novel 2-DOF Electromagnetic Actuator with Linear I/O Relationship](https://arxiv.org/abs/2612.14654)
+- [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467)
 
 **Emerging Topics in SEIKM** (14)
 
-- [PhaseTex: Phase-Guided Multi-View Texture Attacks on Vision-Language-Action Models](https://arxiv.org/abs/2612.12638)
-- [Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645)
-- [GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](https://arxiv.org/abs/2612.13192)
+- [Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation](https://arxiv.org/abs/2612.13773)
+- [Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model](https://arxiv.org/abs/2612.14139)
+- [FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models](https://arxiv.org/abs/2612.14847)
 - _…11 more_
 
-**SEIKM General** (6)
+**SEIKM General** (5)
 
-- [Cyber-Physical Resilience Planning of EV Fast Charging Feeders with Distributed BESS Adequacy under Control Latency and Readiness Requirements](https://arxiv.org/abs/2612.13447)
-- [Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent](https://arxiv.org/abs/2612.11850)
-- [ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data](https://arxiv.org/abs/2612.11780)
-- _…3 more_
+- [Research progress of performance optimization of tunnel magnetoresistive sensors](https://arxiv.org/abs/2612.13715)
+- [Observer Design and Sensor Placement Objectives for Optimal Thermal Deformation Estimation in Lithography](https://arxiv.org/abs/2612.15140)
+- [Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap](https://arxiv.org/abs/2612.14807)
+- _…2 more_
 
 <!-- SEIKM:LATEST:END -->
 
