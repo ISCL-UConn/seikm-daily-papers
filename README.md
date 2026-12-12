@@ -17,53 +17,52 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 11, 2026
+### Latest issue — December 12, 2026
 
-**52** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-11.md)
+**59** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-12.md)
 
 **Informatics for Design and Manufacturing** (14)
 
-- [DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation](https://arxiv.org/abs/2612.15364)
-- [GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding](https://arxiv.org/abs/2612.14382)
-- [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](https://arxiv.org/abs/2612.14537)
+- [Beyond Repository Search: Using Knowledge Graphs to Support Semantic Discovery of Machine Learning Resources](https://arxiv.org/abs/2612.15608)
+- [Does Finer Supervision Help? Global, Face-Wise and Multi-Task Graph Learning for CAD-Based Drawability Prediction](https://arxiv.org/abs/2612.16639)
+- [From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG](https://arxiv.org/abs/2612.16401)
 - _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (2)
+**Design, Simulation and Optimization for Advanced Manufacturing** (6)
 
-- [Transient topology optimization with first-order equivalent static loads via approximate direct sensitivity analysis](https://arxiv.org/abs/2612.14532)
-- [DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation](https://arxiv.org/abs/2612.13879)
+- [Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing](https://arxiv.org/abs/2612.16487)
+- [Tilted-Vat Photopolymerization for High-Density Heterogeneous Lattice Architectures with Functional Integration](https://arxiv.org/abs/2612.17221)
+- [Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems](https://arxiv.org/abs/2612.15882)
+- _…3 more_
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (3)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (9)
 
-- [Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System](https://arxiv.org/abs/2612.14604)
-- [GASS: Graph-Aware Sensor Scheduling for Heterogeneous Sensor Networks](https://arxiv.org/abs/2612.15355)
-- [ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation](https://arxiv.org/abs/2612.14428)
+- [DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins](https://arxiv.org/abs/2612.16502)
+- [Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling](https://arxiv.org/abs/2612.16509)
+- [INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins](https://arxiv.org/abs/2612.17098)
+- _…6 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (12)
+**Engineering Knowledge and Physics-Informed AI/ML** (14)
 
-- [Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning](https://arxiv.org/abs/2612.14753)
-- [Market-Merit-Preserving Control Selection for AC Optimal Power Flow Using Explainable and Physics-Informed Graph Neural Networks](https://arxiv.org/abs/2612.14794)
-- [RAM-i-DEQ: Physics-Informed Warm-Starting of Deep Equilibrium Models for Accelerated MRI Reconstruction](https://arxiv.org/abs/2612.14418)
-- _…9 more_
+- [Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis](https://arxiv.org/abs/2612.16685)
+- [PINN-Based Aerodynamic Load Reconstruction and Differentiable Surrogate Modeling for Aircraft Stability Analysis](https://arxiv.org/abs/2612.15564)
+- [ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting](https://arxiv.org/abs/2612.15849)
+- _…11 more_
 
-**Systems Design** (2)
+**Systems Design** (1)
 
-- [Conceptual Design and Mathematical Modelling of a Novel 2-DOF Electromagnetic Actuator with Linear I/O Relationship](https://arxiv.org/abs/2612.14654)
-- [MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design](https://arxiv.org/abs/2612.15467)
+- [Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems](https://arxiv.org/abs/2612.16180)
 
 **Emerging Topics in SEIKM** (14)
 
-- [Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation](https://arxiv.org/abs/2612.13773)
-- [Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model](https://arxiv.org/abs/2612.14139)
-- [FairACT: Evaluating Demographic Fairness in Vision-Language-Action Models](https://arxiv.org/abs/2612.14847)
+- [How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies](https://arxiv.org/abs/2612.16123)
+- [Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models](https://arxiv.org/abs/2612.15996)
+- [GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models](https://arxiv.org/abs/2612.16438)
 - _…11 more_
 
-**SEIKM General** (5)
+**SEIKM General** (1)
 
-- [Research progress of performance optimization of tunnel magnetoresistive sensors](https://arxiv.org/abs/2612.13715)
-- [Observer Design and Sensor Placement Objectives for Optimal Thermal Deformation Estimation in Lithography](https://arxiv.org/abs/2612.15140)
-- [Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap](https://arxiv.org/abs/2612.14807)
-- _…2 more_
+- [MatQuant: A Benchmark and Coding Harness for Quantitative Figure Reading in Materials Science](https://arxiv.org/abs/2612.15768)
 
 <!-- SEIKM:LATEST:END -->
 
