@@ -17,52 +17,56 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 12, 2026
+### Latest issue — December 16, 2026
 
-**59** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-12.md)
+**60** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-16.md)
 
-**Informatics for Design and Manufacturing** (14)
+**Informatics for Design and Manufacturing** (11)
 
-- [Beyond Repository Search: Using Knowledge Graphs to Support Semantic Discovery of Machine Learning Resources](https://arxiv.org/abs/2612.15608)
-- [Does Finer Supervision Help? Global, Face-Wise and Multi-Task Graph Learning for CAD-Based Drawability Prediction](https://arxiv.org/abs/2612.16639)
-- [From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG](https://arxiv.org/abs/2612.16401)
-- _…11 more_
+- [BioScout: Agentic Evidence Navigation for Biomedical Knowledge Graph Link Prediction](https://arxiv.org/abs/2612.20542)
+- [Agentic Real-to-Sim Mapping for Robot Localisation](https://arxiv.org/abs/2612.21012)
+- [Semantic Data Management Workflows for Materials Science: Applications in Formulation Science and Synchrotron X-ray Diffraction](https://arxiv.org/abs/2612.21165)
+- _…8 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (6)
+**Design, Simulation and Optimization for Advanced Manufacturing** (5)
 
-- [Recurrent Neural Network Architectures for Predicting Microstructure Evolution in Laser-Based Additive Manufacturing](https://arxiv.org/abs/2612.16487)
-- [Tilted-Vat Photopolymerization for High-Density Heterogeneous Lattice Architectures with Functional Integration](https://arxiv.org/abs/2612.17221)
-- [Surrogate-Assisted Nested Hardware-Control Co-Design towards High-Acceleration High-Bandwidth Precision Motion Systems](https://arxiv.org/abs/2612.15882)
-- _…3 more_
+- [Memory-aware gradient enhancement for fracture-resistant topology optimization](https://arxiv.org/abs/2612.19607)
+- [Physics-Factorized Design Representations for Robust Topology Optimization](https://arxiv.org/abs/2612.22890)
+- [Learning While Searching: Optimizer-Agnostic Online Surrogates for Expensive Multi-Objective Optimization](https://arxiv.org/abs/2612.21237)
+- _…2 more_
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (9)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (10)
 
-- [DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins](https://arxiv.org/abs/2612.16502)
-- [Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling](https://arxiv.org/abs/2612.16509)
-- [INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins](https://arxiv.org/abs/2612.17098)
-- _…6 more_
+- [Optimal and Suboptimal Scheduling of the Dual Resource Job Shop Problem with Multi-Skilled Workforce](https://arxiv.org/abs/2612.22585)
+- [Learning Libraries of Scheduling Heuristics with Verifiable Rewards](https://arxiv.org/abs/2612.20271)
+- [A Neuro-Symbolic Architecture for Safe and Feasible Self-Recovery in Multi-Agent Manufacturing Systems](https://arxiv.org/abs/2612.21679)
+- _…7 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (14)
+**Engineering Knowledge and Physics-Informed AI/ML** (11)
 
-- [Multi-physics-informed neural networks enable reliable hydrogen-flow prediction in proton exchange membrane water electrolysis](https://arxiv.org/abs/2612.16685)
-- [PINN-Based Aerodynamic Load Reconstruction and Differentiable Surrogate Modeling for Aircraft Stability Analysis](https://arxiv.org/abs/2612.15564)
-- [ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting](https://arxiv.org/abs/2612.15849)
-- _…11 more_
+- [VP-PINNs: Variable-Projection Physics-Informed Neural Networks for Inverse Problems](https://arxiv.org/abs/2612.21223)
+- [Robust and accurate physics-informed neural networks](https://arxiv.org/abs/2612.19408)
+- [Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability through Embedded Physical Constraints](https://arxiv.org/abs/2612.21183)
+- _…8 more_
 
-**Systems Design** (1)
+**Systems Design** (2)
 
-- [Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems](https://arxiv.org/abs/2612.16180)
+- [Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets](https://arxiv.org/abs/2612.22023)
+- [CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design](https://arxiv.org/abs/2612.19180)
 
-**Emerging Topics in SEIKM** (14)
+**Emerging Topics in SEIKM** (11)
 
-- [How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies](https://arxiv.org/abs/2612.16123)
-- [Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models](https://arxiv.org/abs/2612.15996)
-- [GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models](https://arxiv.org/abs/2612.16438)
-- _…11 more_
+- [Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation](https://arxiv.org/abs/2612.20185)
+- [InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation](https://arxiv.org/abs/2612.21930)
+- [TATE: Teleoperation-Anchored Transformation of Egocentric Data for Robot Learning](https://arxiv.org/abs/2612.21340)
+- _…8 more_
 
-**SEIKM General** (1)
+**SEIKM General** (10)
 
-- [MatQuant: A Benchmark and Coding Harness for Quantitative Figure Reading in Materials Science](https://arxiv.org/abs/2612.15768)
+- [AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science](https://arxiv.org/abs/2612.19557)
+- [A Soft Hashing Algorithm for Computational Materials Science](https://arxiv.org/abs/2612.22518)
+- [Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](https://arxiv.org/abs/2612.19200)
+- _…7 more_
 
 <!-- SEIKM:LATEST:END -->
 
