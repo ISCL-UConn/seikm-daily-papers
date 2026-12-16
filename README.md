@@ -19,54 +19,55 @@ It exists to do three things for the committee:
 
 ### Latest issue — December 16, 2026
 
-**60** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-16.md)
+**53** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-16.md)
 
-**Informatics for Design and Manufacturing** (11)
+**Informatics for Design and Manufacturing** (14)
 
-- [BioScout: Agentic Evidence Navigation for Biomedical Knowledge Graph Link Prediction](https://arxiv.org/abs/2612.20542)
-- [Agentic Real-to-Sim Mapping for Robot Localisation](https://arxiv.org/abs/2612.21012)
-- [Semantic Data Management Workflows for Materials Science: Applications in Formulation Science and Synchrotron X-ray Diffraction](https://arxiv.org/abs/2612.21165)
-- _…8 more_
+- [Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization](https://arxiv.org/abs/2612.24630)
+- [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)
+- [AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://arxiv.org/abs/2612.23116)
+- _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (5)
+**Design, Simulation and Optimization for Advanced Manufacturing** (7)
 
-- [Memory-aware gradient enhancement for fracture-resistant topology optimization](https://arxiv.org/abs/2612.19607)
-- [Physics-Factorized Design Representations for Robust Topology Optimization](https://arxiv.org/abs/2612.22890)
-- [Learning While Searching: Optimizer-Agnostic Online Surrogates for Expensive Multi-Objective Optimization](https://arxiv.org/abs/2612.21237)
-- _…2 more_
+- [SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming](https://arxiv.org/abs/2612.23759)
+- [Topology Optimization of Air-Cooled Heat Sinks: Design Strategies, Numerical Simulation, and Experimental Validation](https://arxiv.org/abs/2612.24937)
+- [An LLM agent harness for plan-execution question answering in STEP-NC-based CNC machining](https://arxiv.org/abs/2612.24264)
+- _…4 more_
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (10)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (4)
 
-- [Optimal and Suboptimal Scheduling of the Dual Resource Job Shop Problem with Multi-Skilled Workforce](https://arxiv.org/abs/2612.22585)
-- [Learning Libraries of Scheduling Heuristics with Verifiable Rewards](https://arxiv.org/abs/2612.20271)
-- [A Neuro-Symbolic Architecture for Safe and Feasible Self-Recovery in Multi-Agent Manufacturing Systems](https://arxiv.org/abs/2612.21679)
-- _…7 more_
+- [STEP-NC edge-cloud manufacturing system featuring real-time workingstep navigation for tool breakage monitoring](https://arxiv.org/abs/2612.24095)
+- [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](https://arxiv.org/abs/2612.25144)
+- [Albus: Network-Aware Expert Localization and Dynamic Balancing with Unified Scheduling for MoE Serving](https://arxiv.org/abs/2612.23026)
+- _…1 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (11)
+**Engineering Knowledge and Physics-Informed AI/ML** (8)
 
-- [VP-PINNs: Variable-Projection Physics-Informed Neural Networks for Inverse Problems](https://arxiv.org/abs/2612.21223)
-- [Robust and accurate physics-informed neural networks](https://arxiv.org/abs/2612.19408)
-- [Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability through Embedded Physical Constraints](https://arxiv.org/abs/2612.21183)
-- _…8 more_
+- [Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models](https://arxiv.org/abs/2612.23744)
+- [Online Automatic Preconditioning for Physics-Informed Training of Neural Operators](https://arxiv.org/abs/2612.23320)
+- [Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab](https://arxiv.org/abs/2612.23560)
+- _…5 more_
 
-**Systems Design** (2)
+**Systems Design** (4)
 
-- [Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets](https://arxiv.org/abs/2612.22023)
-- [CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design](https://arxiv.org/abs/2612.19180)
+- [LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design](https://arxiv.org/abs/2612.23474)
+- [HIVE-FL: Interactive System-Level Design-Space Exploration for Federated Vision on Heterogeneous Edge Cluster](https://arxiv.org/abs/2612.23255)
+- [R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design](https://arxiv.org/abs/2612.23698)
+- _…1 more_
 
-**Emerging Topics in SEIKM** (11)
+**Emerging Topics in SEIKM** (13)
 
-- [Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation](https://arxiv.org/abs/2612.20185)
-- [InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation](https://arxiv.org/abs/2612.21930)
-- [TATE: Teleoperation-Anchored Transformation of Egocentric Data for Robot Learning](https://arxiv.org/abs/2612.21340)
-- _…8 more_
+- [CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly](https://arxiv.org/abs/2612.24612)
+- [SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning](https://arxiv.org/abs/2612.23756)
+- [Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems](https://arxiv.org/abs/2612.24283)
+- _…10 more_
 
-**SEIKM General** (10)
+**SEIKM General** (3)
 
-- [AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science](https://arxiv.org/abs/2612.19557)
-- [A Soft Hashing Algorithm for Computational Materials Science](https://arxiv.org/abs/2612.22518)
-- [Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](https://arxiv.org/abs/2612.19200)
-- _…7 more_
+- [From Inference Accuracy to Closed-Loop Safety: Designing Learning-Enabled Edge/Cloud Cyber-Physical Systems](https://arxiv.org/abs/2612.24608)
+- [A trainable world-model environment platform for embodied animal simulation](https://arxiv.org/abs/2612.23869)
+- [Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition](https://arxiv.org/abs/2612.24290)
 
 <!-- SEIKM:LATEST:END -->
 
