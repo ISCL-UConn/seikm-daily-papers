@@ -17,57 +17,59 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 16, 2026
+### Latest issue — December 17, 2026
 
-**53** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-16.md)
+**60** new papers across **8** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-17.md)
 
-**Informatics for Design and Manufacturing** (14)
+**Systems Engineering and Complex Systems** (1)
 
-- [Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization](https://arxiv.org/abs/2612.24630)
-- [An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification](https://arxiv.org/abs/2612.22966)
-- [AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing](https://arxiv.org/abs/2612.23116)
-- _…11 more_
+- [Observability for Federated Systems of Systems: Lessons from a Space Domain Awareness Experiment](https://arxiv.org/abs/2612.25551)
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (7)
+**Informatics for Design and Manufacturing** (13)
 
-- [SMF-Bench: Measuring and Closing the Knowledge Gaps of Large Language Models in Sheet Metal Forming](https://arxiv.org/abs/2612.23759)
-- [Topology Optimization of Air-Cooled Heat Sinks: Design Strategies, Numerical Simulation, and Experimental Validation](https://arxiv.org/abs/2612.24937)
-- [An LLM agent harness for plan-execution question answering in STEP-NC-based CNC machining](https://arxiv.org/abs/2612.24264)
-- _…4 more_
+- [Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views](https://arxiv.org/abs/2612.25357)
+- [BrepRevise: Agentic Mesh-to-B-rep Reconstruction via 3D Feedback-Guided Surface Instance Refinement](https://arxiv.org/abs/2612.26389)
+- [An evidence-traceable knowledge graph of dengue research cases](https://arxiv.org/abs/2612.25748)
+- _…10 more_
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (4)
+**Design, Simulation and Optimization for Advanced Manufacturing** (3)
 
-- [STEP-NC edge-cloud manufacturing system featuring real-time workingstep navigation for tool breakage monitoring](https://arxiv.org/abs/2612.24095)
-- [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](https://arxiv.org/abs/2612.25144)
-- [Albus: Network-Aware Expert Localization and Dynamic Balancing with Unified Scheduling for MoE Serving](https://arxiv.org/abs/2612.23026)
-- _…1 more_
+- [Incremental Rotation Regularization for Third Medium Contact with First-Order Finite Elements](https://arxiv.org/abs/2612.25850)
+- [MachinePlan-10K: A BRep-Based Synthetic Dataset for Machining Process Planning with Tool-Aware Feature Sampling](https://arxiv.org/abs/2612.25209)
+- [Diffusion-based design of locally resonant sub-systems using a reduced wave finite element framework](https://arxiv.org/abs/2612.25248)
 
-**Engineering Knowledge and Physics-Informed AI/ML** (8)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (9)
 
-- [Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models](https://arxiv.org/abs/2612.23744)
-- [Online Automatic Preconditioning for Physics-Informed Training of Neural Operators](https://arxiv.org/abs/2612.23320)
-- [Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab](https://arxiv.org/abs/2612.23560)
-- _…5 more_
+- [DiffuSchEd: Encoder-only Diffusion for Job Shop Scheduling in Latent Solution Space](https://arxiv.org/abs/2612.26156)
+- [PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination](https://arxiv.org/abs/2612.26977)
+- [Solving Large-Scale Production Scheduling Tasks with a Coherent Ising Machine](https://arxiv.org/abs/2612.25595)
+- _…6 more_
 
-**Systems Design** (4)
+**Engineering Knowledge and Physics-Informed AI/ML** (12)
 
-- [LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design](https://arxiv.org/abs/2612.23474)
-- [HIVE-FL: Interactive System-Level Design-Space Exploration for Federated Vision on Heterogeneous Edge Cluster](https://arxiv.org/abs/2612.23255)
-- [R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design](https://arxiv.org/abs/2612.23698)
-- _…1 more_
+- [Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks](https://arxiv.org/abs/2612.25426)
+- [Physics-Informed Neural Operators as Surrogates for Optimal Control: Residual-Based Error Bounds and Adjoint-Corrected Gradients](https://arxiv.org/abs/2612.26388)
+- [Physics-Informed Neural Network Identification of a Phase-Change-Material-Enhanced Heat Exchanger](https://arxiv.org/abs/2612.25244)
+- _…9 more_
+
+**Systems Design** (2)
+
+- [Anomaly detection in tree-structured datasets for application in industrial automotive design for crashworthiness](https://arxiv.org/abs/2612.26749)
+- [Co-Design Games: Strategic Interaction in Compositional, Multi-Objective, Multi-Stakeholder Design](https://arxiv.org/abs/2612.27225)
 
 **Emerging Topics in SEIKM** (13)
 
-- [CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly](https://arxiv.org/abs/2612.24612)
-- [SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning](https://arxiv.org/abs/2612.23756)
-- [Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems](https://arxiv.org/abs/2612.24283)
+- [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114)
+- [Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](https://arxiv.org/abs/2612.26675)
+- [asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger](https://arxiv.org/abs/2612.26141)
 - _…10 more_
 
-**SEIKM General** (3)
+**SEIKM General** (7)
 
-- [From Inference Accuracy to Closed-Loop Safety: Designing Learning-Enabled Edge/Cloud Cyber-Physical Systems](https://arxiv.org/abs/2612.24608)
-- [A trainable world-model environment platform for embodied animal simulation](https://arxiv.org/abs/2612.23869)
-- [Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition](https://arxiv.org/abs/2612.24290)
+- [Q-MORBO-Mix: A Hybrid Quantum-Classical, GPU-Accelerated Framework for High-Dimensional, Low-Data, Mixed-Variable Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2612.26494)
+- [Multi-objective molecular inverse design through weighted and autonomous preference optimization](https://arxiv.org/abs/2612.25761)
+- [phono3py-gpu: GPU-accelerated phonon thermal transport for materials screening and complex crystals](https://arxiv.org/abs/2612.25708)
+- _…4 more_
 
 <!-- SEIKM:LATEST:END -->
 
