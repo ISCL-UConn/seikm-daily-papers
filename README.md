@@ -17,59 +17,61 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 17, 2026
+### Latest issue — December 18, 2026
 
-**60** new papers across **8** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-17.md)
+**54** new papers across **8** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-18.md)
 
-**Systems Engineering and Complex Systems** (1)
+**Systems Engineering and Complex Systems** (2)
 
-- [Observability for Federated Systems of Systems: Lessons from a Space Domain Awareness Experiment](https://arxiv.org/abs/2612.25551)
+- [Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill](https://arxiv.org/abs/2612.27668)
+- [CAUSA: Tracing Uncertainty Requirements to Source Revisions in Multi-Model Architectures](https://arxiv.org/abs/2612.28661)
 
-**Informatics for Design and Manufacturing** (13)
+**Informatics for Design and Manufacturing** (14)
 
-- [Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views](https://arxiv.org/abs/2612.25357)
-- [BrepRevise: Agentic Mesh-to-B-rep Reconstruction via 3D Feedback-Guided Surface Instance Refinement](https://arxiv.org/abs/2612.26389)
-- [An evidence-traceable knowledge graph of dengue research cases](https://arxiv.org/abs/2612.25748)
-- _…10 more_
+- [Augmentation-Induced Invariances for Contrastive Boundary-Representation CAD Learning](https://arxiv.org/abs/2612.28482)
+- [Agentic Data Integration: Towards Understanding Agent-generated Code](https://arxiv.org/abs/2612.28639)
+- [Semantic Content Difficulty: Ensemble Disagreement in Ontology-Based Text Categorization](https://arxiv.org/abs/2612.28075)
+- _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (3)
+**Design, Simulation and Optimization for Advanced Manufacturing** (4)
 
-- [Incremental Rotation Regularization for Third Medium Contact with First-Order Finite Elements](https://arxiv.org/abs/2612.25850)
-- [MachinePlan-10K: A BRep-Based Synthetic Dataset for Machining Process Planning with Tool-Aware Feature Sampling](https://arxiv.org/abs/2612.25209)
-- [Diffusion-based design of locally resonant sub-systems using a reduced wave finite element framework](https://arxiv.org/abs/2612.25248)
+- [A Riemannian view on topology optimization](https://arxiv.org/abs/2612.29106)
+- [Topology optimization with design-dependent contact surfaces](https://arxiv.org/abs/2612.27595)
+- [Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy](https://arxiv.org/abs/2612.29128)
+- _…1 more_
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (9)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (7)
 
-- [DiffuSchEd: Encoder-only Diffusion for Job Shop Scheduling in Latent Solution Space](https://arxiv.org/abs/2612.26156)
-- [PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination](https://arxiv.org/abs/2612.26977)
-- [Solving Large-Scale Production Scheduling Tasks with a Coherent Ising Machine](https://arxiv.org/abs/2612.25595)
-- _…6 more_
+- [Transport-Aware Digital-Model based Distributed Control Approach for Job Shops with Autonomous Vehicles](https://arxiv.org/abs/2612.28116)
+- [Decoding the Living Organism: A Deep Learning Digital Twin for Plant Stress Forecasting](https://arxiv.org/abs/2612.28875)
+- [Digital Twins for Chemical Engineering Research, Education, and Outreach](https://arxiv.org/abs/2612.27644)
+- _…4 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (12)
+**Engineering Knowledge and Physics-Informed AI/ML** (14)
 
-- [Capturing High-Frequency Features Using HF-Boost Based Spectrally Adaptive Physics-Informed Neural Networks](https://arxiv.org/abs/2612.25426)
-- [Physics-Informed Neural Operators as Surrogates for Optimal Control: Residual-Based Error Bounds and Adjoint-Corrected Gradients](https://arxiv.org/abs/2612.26388)
-- [Physics-Informed Neural Network Identification of a Phase-Change-Material-Enhanced Heat Exchanger](https://arxiv.org/abs/2612.25244)
-- _…9 more_
+- [Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks](https://arxiv.org/abs/2612.27867)
+- [Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors](https://arxiv.org/abs/2612.29251)
+- [An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network](https://arxiv.org/abs/2612.28301)
+- _…11 more_
 
 **Systems Design** (2)
 
-- [Anomaly detection in tree-structured datasets for application in industrial automotive design for crashworthiness](https://arxiv.org/abs/2612.26749)
-- [Co-Design Games: Strategic Interaction in Compositional, Multi-Objective, Multi-Stakeholder Design](https://arxiv.org/abs/2612.27225)
+- [MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization](https://arxiv.org/abs/2612.27619)
+- [Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models](https://arxiv.org/abs/2612.27657)
 
-**Emerging Topics in SEIKM** (13)
+**Emerging Topics in SEIKM** (7)
 
-- [Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution](https://arxiv.org/abs/2612.26114)
-- [Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](https://arxiv.org/abs/2612.26675)
-- [asFinger: Harnessing Parametric Design for Robot Learning with A Simple Finger](https://arxiv.org/abs/2612.26141)
-- _…10 more_
-
-**SEIKM General** (7)
-
-- [Q-MORBO-Mix: A Hybrid Quantum-Classical, GPU-Accelerated Framework for High-Dimensional, Low-Data, Mixed-Variable Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2612.26494)
-- [Multi-objective molecular inverse design through weighted and autonomous preference optimization](https://arxiv.org/abs/2612.25761)
-- [phono3py-gpu: GPU-accelerated phonon thermal transport for materials screening and complex crystals](https://arxiv.org/abs/2612.25708)
+- [COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks](https://arxiv.org/abs/2612.27404)
+- [Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference](https://arxiv.org/abs/2612.28082)
+- [EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)
 - _…4 more_
+
+**SEIKM General** (4)
+
+- [Multiscale Binary Collision Approximation Simulators for Radiation Damage and Surface Evolution: Transferable Coupling Paradigms, Dense-Voxel-Free Microstructures, Spectral Topography, and Conservation-Driven Verification](https://arxiv.org/abs/2612.27811)
+- [Benchmarking design-of-experiments guidance in physics-grounded engineering simulations](https://arxiv.org/abs/2612.28262)
+- [Federated learning of 3D point clouds for geometric qualification of gears](https://arxiv.org/abs/2612.27682)
+- _…1 more_
 
 <!-- SEIKM:LATEST:END -->
 
