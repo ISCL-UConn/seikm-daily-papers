@@ -17,61 +17,57 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 18, 2026
+### Latest issue — December 21, 2026
 
-**54** new papers across **8** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-18.md)
+**56** new papers across **8** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-21.md)
 
-**Systems Engineering and Complex Systems** (2)
+**Systems Engineering and Complex Systems** (1)
 
-- [Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill](https://arxiv.org/abs/2612.27668)
-- [CAUSA: Tracing Uncertainty Requirements to Source Revisions in Multi-Model Architectures](https://arxiv.org/abs/2612.28661)
+- [Android Automotive for Software-Defined Vehicles: An Assessment of Capabilities, Limitations, and Future Directions](https://arxiv.org/abs/2612.29463)
 
 **Informatics for Design and Manufacturing** (14)
 
-- [Augmentation-Induced Invariances for Contrastive Boundary-Representation CAD Learning](https://arxiv.org/abs/2612.28482)
-- [Agentic Data Integration: Towards Understanding Agent-generated Code](https://arxiv.org/abs/2612.28639)
-- [Semantic Content Difficulty: Ensemble Disagreement in Ontology-Based Text Categorization](https://arxiv.org/abs/2612.28075)
+- [GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text](https://arxiv.org/abs/2612.31092)
+- [SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits](https://arxiv.org/abs/2612.30548)
+- [A GTFS Ontology: Dual-Profiled OWL 2 DL and OWL 2 RL Representations of the General Transit Feed Specification](https://arxiv.org/abs/2612.30787)
 - _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (4)
+**Design, Simulation and Optimization for Advanced Manufacturing** (3)
 
-- [A Riemannian view on topology optimization](https://arxiv.org/abs/2612.29106)
-- [Topology optimization with design-dependent contact surfaces](https://arxiv.org/abs/2612.27595)
-- [Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy](https://arxiv.org/abs/2612.29128)
-- _…1 more_
+- [Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption](https://arxiv.org/abs/2612.31263)
+- [Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption](https://arxiv.org/abs/2612.30562)
+- [Data-Efficient Inverse Design of Fatigue-Resistant Spinodoid Metamaterials](https://arxiv.org/abs/2612.30420)
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (7)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (10)
 
-- [Transport-Aware Digital-Model based Distributed Control Approach for Job Shops with Autonomous Vehicles](https://arxiv.org/abs/2612.28116)
-- [Decoding the Living Organism: A Deep Learning Digital Twin for Plant Stress Forecasting](https://arxiv.org/abs/2612.28875)
-- [Digital Twins for Chemical Engineering Research, Education, and Outreach](https://arxiv.org/abs/2612.27644)
-- _…4 more_
+- [JevSched: Empowering Pre-trained System One Models to Solve Shop Scheduling Problems](https://arxiv.org/abs/2612.30503)
+- [SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow](https://arxiv.org/abs/2612.30126)
+- [LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information](https://arxiv.org/abs/2612.30988)
+- _…7 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (14)
+**Engineering Knowledge and Physics-Informed AI/ML** (12)
 
-- [Adaptive Asymmetric Loss Balancing for Physics-Informed Neural Networks](https://arxiv.org/abs/2612.27867)
-- [Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors](https://arxiv.org/abs/2612.29251)
-- [An Effective Energy Consumption Prediction Model in Robot-assisted Additive Manufacturing Using Physics-informed LSTM Neural Network](https://arxiv.org/abs/2612.28301)
-- _…11 more_
+- [Bayesian Physics-Informed Neural Networks in Fire Front Prediction](https://arxiv.org/abs/2612.30068)
+- [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](https://arxiv.org/abs/2612.30632)
+- [Capabilities, Limitations and Validation of Physics-Informed Surrogate Models for Electric Vehicle Powertrains From Component to System Level](https://arxiv.org/abs/2612.30365)
+- _…9 more_
 
-**Systems Design** (2)
+**Systems Design** (1)
 
-- [MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization](https://arxiv.org/abs/2612.27619)
-- [Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models](https://arxiv.org/abs/2612.27657)
+- [Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators](https://arxiv.org/abs/2612.30328)
 
-**Emerging Topics in SEIKM** (7)
+**Emerging Topics in SEIKM** (12)
 
-- [COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks](https://arxiv.org/abs/2612.27404)
-- [Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference](https://arxiv.org/abs/2612.28082)
-- [EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)
-- _…4 more_
+- [TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models](https://arxiv.org/abs/2612.30045)
+- [CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence](https://arxiv.org/abs/2612.30179)
+- [RoLT: Robot Learning with Text](https://arxiv.org/abs/2612.30082)
+- _…9 more_
 
-**SEIKM General** (4)
+**SEIKM General** (3)
 
-- [Multiscale Binary Collision Approximation Simulators for Radiation Damage and Surface Evolution: Transferable Coupling Paradigms, Dense-Voxel-Free Microstructures, Spectral Topography, and Conservation-Driven Verification](https://arxiv.org/abs/2612.27811)
-- [Benchmarking design-of-experiments guidance in physics-grounded engineering simulations](https://arxiv.org/abs/2612.28262)
-- [Federated learning of 3D point clouds for geometric qualification of gears](https://arxiv.org/abs/2612.27682)
-- _…1 more_
+- [Porting a Production CFD Code from Fortran to C++ Using a Self-Hosted LLM with Bitwise Validation](https://arxiv.org/abs/2612.30539)
+- [PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?](https://arxiv.org/abs/2612.31262)
+- [When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques](https://arxiv.org/abs/2612.30534)
 
 <!-- SEIKM:LATEST:END -->
 
