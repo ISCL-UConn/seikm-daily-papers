@@ -17,57 +17,55 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 21, 2026
+### Latest issue — December 22, 2026
 
-**56** new papers across **8** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-21.md)
+**60** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-22.md)
 
-**Systems Engineering and Complex Systems** (1)
+**Informatics for Design and Manufacturing** (11)
 
-- [Android Automotive for Software-Defined Vehicles: An Assessment of Capabilities, Limitations, and Future Directions](https://arxiv.org/abs/2612.29463)
+- [ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation](https://arxiv.org/abs/2612.33760)
+- [NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation](https://arxiv.org/abs/2612.35246)
+- [OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs](https://arxiv.org/abs/2612.34248)
+- _…8 more_
 
-**Informatics for Design and Manufacturing** (14)
+**Design, Simulation and Optimization for Advanced Manufacturing** (5)
 
-- [GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text](https://arxiv.org/abs/2612.31092)
-- [SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits](https://arxiv.org/abs/2612.30548)
-- [A GTFS Ontology: Dual-Profiled OWL 2 DL and OWL 2 RL Representations of the General Transit Feed Specification](https://arxiv.org/abs/2612.30787)
-- _…11 more_
-
-**Design, Simulation and Optimization for Advanced Manufacturing** (3)
-
-- [Explainable ML-Driven Co-Optimization of Fractional Viscoelastic Properties and Metamaterial Geometry for Broadband Underwater Sound Absorption](https://arxiv.org/abs/2612.31263)
-- [Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption](https://arxiv.org/abs/2612.30562)
-- [Data-Efficient Inverse Design of Fatigue-Resistant Spinodoid Metamaterials](https://arxiv.org/abs/2612.30420)
+- [Spatially-Localized Implicit Manifold for Manufacturable Shape Optimization](https://arxiv.org/abs/2612.32801)
+- [Energy-efficient 3D composite manufacturing through localized Joule heating and tension-driven structuring](https://arxiv.org/abs/2612.31425)
+- [Shape optimization under uncertainty in quasilinear thermoelasticity](https://arxiv.org/abs/2612.34683)
+- _…2 more_
 
 **Digital Twins, Manufacturing Systems, and Supply Chains** (10)
 
-- [JevSched: Empowering Pre-trained System One Models to Solve Shop Scheduling Problems](https://arxiv.org/abs/2612.30503)
-- [SOCR: Applying CPU and Cluster Scheduling Strategies to Recursive Self-Improvement Workflow](https://arxiv.org/abs/2612.30126)
-- [LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information](https://arxiv.org/abs/2612.30988)
+- [Interactive effects of seasonal-demand characteristics on manufacturing systems](https://arxiv.org/abs/2612.32512)
+- [Asymmetric Gradient Boosting for Carbon Forecasting and Deadline-Aware Green-Window Scheduling](https://arxiv.org/abs/2612.32405)
+- [Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation](https://arxiv.org/abs/2612.33920)
 - _…7 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (12)
+**Engineering Knowledge and Physics-Informed AI/ML** (11)
 
-- [Bayesian Physics-Informed Neural Networks in Fire Front Prediction](https://arxiv.org/abs/2612.30068)
-- [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](https://arxiv.org/abs/2612.30632)
-- [Capabilities, Limitations and Validation of Physics-Informed Surrogate Models for Electric Vehicle Powertrains From Component to System Level](https://arxiv.org/abs/2612.30365)
-- _…9 more_
+- [Physics-Informed Neural Operator Surrogate for 3+1D Viscous Hydrodynamic Evolution of the Quark-Gluon Plasma](https://arxiv.org/abs/2612.33735)
+- [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](https://arxiv.org/abs/2612.33829)
+- [EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations](https://arxiv.org/abs/2612.33358)
+- _…8 more_
 
 **Systems Design** (1)
 
-- [Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators](https://arxiv.org/abs/2612.30328)
+- [Communication and Control Co-Design for Nonlinear Control-Non-Affine Wireless Systems with Limited Resources](https://arxiv.org/abs/2612.34456)
 
-**Emerging Topics in SEIKM** (12)
+**Emerging Topics in SEIKM** (11)
 
-- [TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models](https://arxiv.org/abs/2612.30045)
-- [CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence](https://arxiv.org/abs/2612.30179)
-- [RoLT: Robot Learning with Text](https://arxiv.org/abs/2612.30082)
-- _…9 more_
+- [Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming](https://arxiv.org/abs/2612.35217)
+- [Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction](https://arxiv.org/abs/2612.34237)
+- [Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities](https://arxiv.org/abs/2612.31897)
+- _…8 more_
 
-**SEIKM General** (3)
+**SEIKM General** (11)
 
-- [Porting a Production CFD Code from Fortran to C++ Using a Self-Hosted LLM with Bitwise Validation](https://arxiv.org/abs/2612.30539)
-- [PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?](https://arxiv.org/abs/2612.31262)
-- [When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques](https://arxiv.org/abs/2612.30534)
+- [AI-resistance of materials science: the château fort in the AI era](https://arxiv.org/abs/2612.31364)
+- [Robust Federated Learning under Byzantine Attacks in Automotive Semantic Segmentation](https://arxiv.org/abs/2612.31991)
+- [DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)
+- _…8 more_
 
 <!-- SEIKM:LATEST:END -->
 
