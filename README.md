@@ -17,55 +17,44 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 22, 2026
+### Latest issue — December 23, 2026
 
-**60** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-22.md)
+**43** new papers across **6** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-23.md)
 
-**Informatics for Design and Manufacturing** (11)
+**Informatics for Design and Manufacturing** (14)
 
-- [ThreadAtlas: A Provenance-Preserving Knowledge Graph Framework for Retrieval-Augmented Generation](https://arxiv.org/abs/2612.33760)
-- [NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation](https://arxiv.org/abs/2612.35246)
-- [OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs](https://arxiv.org/abs/2612.34248)
-- _…8 more_
+- [HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering](https://arxiv.org/abs/2612.37492)
+- [Bridging Common Data Models and AI: A Hybrid Neuro-Symbolic Architecture for Biomedical Interoperability](https://arxiv.org/abs/2612.35554)
+- [CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction](https://arxiv.org/abs/2612.36662)
+- _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (5)
+**Design, Simulation and Optimization for Advanced Manufacturing** (1)
 
-- [Spatially-Localized Implicit Manifold for Manufacturable Shape Optimization](https://arxiv.org/abs/2612.32801)
-- [Energy-efficient 3D composite manufacturing through localized Joule heating and tension-driven structuring](https://arxiv.org/abs/2612.31425)
-- [Shape optimization under uncertainty in quasilinear thermoelasticity](https://arxiv.org/abs/2612.34683)
-- _…2 more_
+- [Solving gradient flow equations by adaptive space-time finite elements and bilevel variable-metric optimization](https://arxiv.org/abs/2612.37212)
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (10)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (3)
 
-- [Interactive effects of seasonal-demand characteristics on manufacturing systems](https://arxiv.org/abs/2612.32512)
-- [Asymmetric Gradient Boosting for Carbon Forecasting and Deadline-Aware Green-Window Scheduling](https://arxiv.org/abs/2612.32405)
-- [Twin-DAgger: Synergizing Digital Twins and Human Corrections for Efficient Robot Manipulation](https://arxiv.org/abs/2612.33920)
+- [Digital Twins for Manufacturing Machine Tools: Architecture and Validation Principles](https://arxiv.org/abs/2612.35557)
+- [CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)
+- [Design, Development, and Preliminary Validation of a Novel 9-DOF Hybrid Manipulator for High-Throughput Agricultural Operations](https://arxiv.org/abs/2612.36126)
+
+**Engineering Knowledge and Physics-Informed AI/ML** (10)
+
+- [A Distributed Parameter Identification Approach for Habitat-Modulated Population Dynamics via Physics-Informed Neural Networks](https://arxiv.org/abs/2612.35883)
+- [Rapid prediction of seismic wavefields in 3D geological and topographical settings using a Tensorized Fourier Neural Operator](https://arxiv.org/abs/2612.36822)
+- [Certifying Physics-Informed Surrogates for PDE-Constrained Optimization](https://arxiv.org/abs/2612.36920)
 - _…7 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (11)
+**Emerging Topics in SEIKM** (14)
 
-- [Physics-Informed Neural Operator Surrogate for 3+1D Viscous Hydrodynamic Evolution of the Quark-Gluon Plasma](https://arxiv.org/abs/2612.33735)
-- [Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs](https://arxiv.org/abs/2612.33829)
-- [EQUIP: Towards a Diffusion Foundation Model for PDEs under Partial Observations](https://arxiv.org/abs/2612.33358)
-- _…8 more_
+- [Learning to Generalize across Visual Domains for Vision-Language-Action Models](https://arxiv.org/abs/2612.37227)
+- [Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs](https://arxiv.org/abs/2612.36361)
+- [Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592)
+- _…11 more_
 
-**Systems Design** (1)
+**SEIKM General** (1)
 
-- [Communication and Control Co-Design for Nonlinear Control-Non-Affine Wireless Systems with Limited Resources](https://arxiv.org/abs/2612.34456)
-
-**Emerging Topics in SEIKM** (11)
-
-- [Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming](https://arxiv.org/abs/2612.35217)
-- [Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction](https://arxiv.org/abs/2612.34237)
-- [Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities](https://arxiv.org/abs/2612.31897)
-- _…8 more_
-
-**SEIKM General** (11)
-
-- [AI-resistance of materials science: the château fort in the AI era](https://arxiv.org/abs/2612.31364)
-- [Robust Federated Learning under Byzantine Attacks in Automotive Semantic Segmentation](https://arxiv.org/abs/2612.31991)
-- [DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)
-- _…8 more_
+- [Guarantees and Assumptions in Data-Driven Cyber-Physical Systems: A Survey](https://arxiv.org/abs/2612.36318)
 
 <!-- SEIKM:LATEST:END -->
 
