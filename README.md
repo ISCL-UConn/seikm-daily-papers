@@ -17,44 +17,55 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 23, 2026
+### Latest issue — December 24, 2026
 
-**43** new papers across **6** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-23.md)
+**58** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-24.md)
 
 **Informatics for Design and Manufacturing** (14)
 
-- [HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering](https://arxiv.org/abs/2612.37492)
-- [Bridging Common Data Models and AI: A Hybrid Neuro-Symbolic Architecture for Biomedical Interoperability](https://arxiv.org/abs/2612.35554)
-- [CoverKG: Coverage and Compactness Dual Rewards for Knowledge Graph Extraction](https://arxiv.org/abs/2612.36662)
+- [Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents](https://arxiv.org/abs/2612.38804)
+- [maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis](https://arxiv.org/abs/2612.38064)
+- [The INTENT Ontology: An Ontology for Intent-based Data Operation in the Computing Continuum](https://arxiv.org/abs/2612.38793)
 - _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (1)
+**Design, Simulation and Optimization for Advanced Manufacturing** (4)
 
-- [Solving gradient flow equations by adaptive space-time finite elements and bilevel variable-metric optimization](https://arxiv.org/abs/2612.37212)
+- [A connectivity-aware multiscale framework for thermal design of TPMS lattice structures](https://arxiv.org/abs/2612.39349)
+- [A unified homogenization framework for cubic-symmetric bio-inspired triply periodic minimal surface (TPMS) metamaterials](https://arxiv.org/abs/2612.39340)
+- [Preparation and sintering behavior of ultra-low temperature sinterable Ag nanoparticles](https://arxiv.org/abs/2612.38411)
+- _…1 more_
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (3)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (10)
 
-- [Digital Twins for Manufacturing Machine Tools: Architecture and Validation Principles](https://arxiv.org/abs/2612.35557)
-- [CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)
-- [Design, Development, and Preliminary Validation of a Novel 9-DOF Hybrid Manipulator for High-Throughput Agricultural Operations](https://arxiv.org/abs/2612.36126)
-
-**Engineering Knowledge and Physics-Informed AI/ML** (10)
-
-- [A Distributed Parameter Identification Approach for Habitat-Modulated Population Dynamics via Physics-Informed Neural Networks](https://arxiv.org/abs/2612.35883)
-- [Rapid prediction of seismic wavefields in 3D geological and topographical settings using a Tensorized Fourier Neural Operator](https://arxiv.org/abs/2612.36822)
-- [Certifying Physics-Informed Surrogates for PDE-Constrained Optimization](https://arxiv.org/abs/2612.36920)
+- [SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents](https://arxiv.org/abs/2612.38480)
+- [Disruptions in Supply Chains: Definition, Origins, and Assessment Measures](https://arxiv.org/abs/2612.38529)
+- [DIVE: A Differentiable Digital Twin for Integrated Voyage Exposure Minimization via Adaptive Ship-Speed Optimization](https://arxiv.org/abs/2612.38124)
 - _…7 more_
 
-**Emerging Topics in SEIKM** (14)
+**Engineering Knowledge and Physics-Informed AI/ML** (14)
 
-- [Learning to Generalize across Visual Domains for Vision-Language-Action Models](https://arxiv.org/abs/2612.37227)
-- [Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs](https://arxiv.org/abs/2612.36361)
-- [Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592)
+- [Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids](https://arxiv.org/abs/2612.38293)
+- [Physics-Informed Wiener Chaos Operators for Itô Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity](https://arxiv.org/abs/2612.38890)
+- [Right Feature, Right Place: Residual-Driven Construction of Cauchy-Adaptive Physics-Informed Neural Networks](https://arxiv.org/abs/2612.38473)
 - _…11 more_
 
-**SEIKM General** (1)
+**Systems Design** (1)
 
-- [Guarantees and Assumptions in Data-Driven Cyber-Physical Systems: A Survey](https://arxiv.org/abs/2612.36318)
+- [Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design](https://arxiv.org/abs/2612.37870)
+
+**Emerging Topics in SEIKM** (10)
+
+- [Pursuing the Substance of Rigor: On Replicability, Reproducibility, and the Empirical Foundations of Visualization Research](https://arxiv.org/abs/2612.38107)
+- [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163)
+- [Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232)
+- _…7 more_
+
+**SEIKM General** (5)
+
+- [Predictive Design of Chirality through Fluid Flow Induced Fiber Twisting](https://arxiv.org/abs/2612.39421)
+- [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](https://arxiv.org/abs/2612.38007)
+- [When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation](https://arxiv.org/abs/2612.39074)
+- _…2 more_
 
 <!-- SEIKM:LATEST:END -->
 
