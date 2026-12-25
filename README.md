@@ -17,55 +17,53 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 24, 2026
+### Latest issue — December 25, 2026
 
-**58** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-24.md)
+**53** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-25.md)
 
 **Informatics for Design and Manufacturing** (14)
 
-- [Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents](https://arxiv.org/abs/2612.38804)
-- [maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis](https://arxiv.org/abs/2612.38064)
-- [The INTENT Ontology: An Ontology for Intent-based Data Operation in the Computing Continuum](https://arxiv.org/abs/2612.38793)
+- [Agentic System for Auditable Geometry Repair, Defeaturing, and Mesh Generation for Finite Element Analysis](https://arxiv.org/abs/2612.40126)
+- [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332)
+- [The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect](https://arxiv.org/abs/2612.40776)
 - _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (4)
+**Design, Simulation and Optimization for Advanced Manufacturing** (3)
 
-- [A connectivity-aware multiscale framework for thermal design of TPMS lattice structures](https://arxiv.org/abs/2612.39349)
-- [A unified homogenization framework for cubic-symmetric bio-inspired triply periodic minimal surface (TPMS) metamaterials](https://arxiv.org/abs/2612.39340)
-- [Preparation and sintering behavior of ultra-low temperature sinterable Ag nanoparticles](https://arxiv.org/abs/2612.38411)
-- _…1 more_
+- [Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft](https://arxiv.org/abs/2612.39850)
+- [Semantically aligned fault diagnosis from PFMEA to sensor observations](https://arxiv.org/abs/2612.40341)
+- [Dynamic Stochastic Finite Elements for Multivariate Material and Loading Uncertainty Using Time-Dependent Polynomial Chaos in Tensor-Train Format](https://arxiv.org/abs/2612.40342)
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (10)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (2)
 
-- [SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents](https://arxiv.org/abs/2612.38480)
-- [Disruptions in Supply Chains: Definition, Origins, and Assessment Measures](https://arxiv.org/abs/2612.38529)
-- [DIVE: A Differentiable Digital Twin for Integrated Voyage Exposure Minimization via Adaptive Ship-Speed Optimization](https://arxiv.org/abs/2612.38124)
-- _…7 more_
+- [A Scalable Deep Graph Generative Framework for Digital Twin Networks](https://arxiv.org/abs/2612.40400)
+- [Monotonicity in Sensor Scheduling for Remote State Estimation over Hidden Markov Channels](https://arxiv.org/abs/2612.40096)
 
-**Engineering Knowledge and Physics-Informed AI/ML** (14)
+**Engineering Knowledge and Physics-Informed AI/ML** (13)
 
-- [Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids](https://arxiv.org/abs/2612.38293)
-- [Physics-Informed Wiener Chaos Operators for Itô Stochastic Partial Differential Equations with Dynamics-Dependent Uncertainty Fidelity](https://arxiv.org/abs/2612.38890)
-- [Right Feature, Right Place: Residual-Driven Construction of Cauchy-Adaptive Physics-Informed Neural Networks](https://arxiv.org/abs/2612.38473)
-- _…11 more_
+- [Universal Differential Equations for Hybrid Modeling in Process Systems Engineering: Concepts and Case Studies](https://arxiv.org/abs/2612.39845)
+- [Fisher-Informed Neural Operators for PDE-Constrained Inversion](https://arxiv.org/abs/2612.41307)
+- [Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation](https://arxiv.org/abs/2612.39875)
+- _…10 more_
 
-**Systems Design** (1)
+**Systems Design** (2)
 
-- [Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design](https://arxiv.org/abs/2612.37870)
+- [Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design](https://arxiv.org/abs/2612.40937)
+- [LLM Personas as Creative Partners: How Synthetic Stakeholder Roles Shape Video-Based Ideation](https://arxiv.org/abs/2612.40674)
 
-**Emerging Topics in SEIKM** (10)
+**Emerging Topics in SEIKM** (12)
 
-- [Pursuing the Substance of Rigor: On Replicability, Reproducibility, and the Empirical Foundations of Visualization Research](https://arxiv.org/abs/2612.38107)
-- [Litchi: A Multiscale Agentic Simulator for Physical AI](https://arxiv.org/abs/2612.38163)
-- [Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232)
-- _…7 more_
+- [LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699)
+- [Mission-Time-Constrained SC3 Co-Design for the Internet of Embodied AI Agents](https://arxiv.org/abs/2612.40344)
+- [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)
+- _…9 more_
 
-**SEIKM General** (5)
+**SEIKM General** (7)
 
-- [Predictive Design of Chirality through Fluid Flow Induced Fiber Twisting](https://arxiv.org/abs/2612.39421)
-- [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](https://arxiv.org/abs/2612.38007)
-- [When does the density functional matter for the microstructure? Si diffusion in Al from first principles, propagated through a phase-field model of Si precipitation](https://arxiv.org/abs/2612.39074)
-- _…2 more_
+- [Spatial Resiliency in Cyber-Physical Systems](https://arxiv.org/abs/2612.39841)
+- [Transport closures for charged porous materials](https://arxiv.org/abs/2612.41062)
+- [Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent](https://arxiv.org/abs/2612.40356)
+- _…4 more_
 
 <!-- SEIKM:LATEST:END -->
 
