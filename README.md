@@ -17,53 +17,55 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 25, 2026
+### Latest issue — December 29, 2026
 
-**53** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-25.md)
+**60** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-29.md)
 
-**Informatics for Design and Manufacturing** (14)
+**Informatics for Design and Manufacturing** (12)
 
-- [Agentic System for Auditable Geometry Repair, Defeaturing, and Mesh Generation for Finite Element Analysis](https://arxiv.org/abs/2612.40126)
-- [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332)
-- [The Ontology Bound: Measuring What Evaluations of Enterprise LLM Agents Can Detect](https://arxiv.org/abs/2612.40776)
-- _…11 more_
+- [CADre: Agentic CAD Reverse Engineering via Programmatic Geometry Inspection](https://arxiv.org/abs/2612.41858)
+- [FlowBD-R1: Ontology-guided evidence retrieval for redox flow-battery research](https://arxiv.org/abs/2612.42468)
+- [GrowBrep: Growing Closed B-Rep Shells One Face at a Time under Grammar Constraints](https://arxiv.org/abs/2612.42743)
+- _…9 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (3)
+**Design, Simulation and Optimization for Advanced Manufacturing** (4)
 
-- [Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft](https://arxiv.org/abs/2612.39850)
-- [Semantically aligned fault diagnosis from PFMEA to sensor observations](https://arxiv.org/abs/2612.40341)
-- [Dynamic Stochastic Finite Elements for Multivariate Material and Loading Uncertainty Using Time-Dependent Polynomial Chaos in Tensor-Train Format](https://arxiv.org/abs/2612.40342)
+- [Residual-Stress Shielding in Brittle Fracture: A Configurational Phase-Field Framework with Diffuse Virtual Crack Extension](https://arxiv.org/abs/2612.43973)
+- [Rapid Prediction of Stiffness, Strength, and Failure Modes for Stretch-Dominated Mechanical Metamaterials](https://arxiv.org/abs/2612.43677)
+- [DRAFTER: Text-Guided Diffusion for Architectural Form Generation with Performance-Driven Refinement via LLM Reparameterization and Evolved Surrogate Models](https://arxiv.org/abs/2612.43595)
+- _…1 more_
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (2)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (10)
 
-- [A Scalable Deep Graph Generative Framework for Digital Twin Networks](https://arxiv.org/abs/2612.40400)
-- [Monotonicity in Sensor Scheduling for Remote State Estimation over Hidden Markov Channels](https://arxiv.org/abs/2612.40096)
+- [WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids](https://arxiv.org/abs/2612.41737)
+- [Next-Gen Car Manufacturing: Optimizing with Deep Reinforcement Learning and Digital Twins](https://arxiv.org/abs/2612.43745)
+- [Physics-Based Actuator Digital Twins for Predicting Joint Motion and Drive Current Across Payloads](https://arxiv.org/abs/2612.42625)
+- _…7 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (13)
+**Engineering Knowledge and Physics-Informed AI/ML** (12)
 
-- [Universal Differential Equations for Hybrid Modeling in Process Systems Engineering: Concepts and Case Studies](https://arxiv.org/abs/2612.39845)
-- [Fisher-Informed Neural Operators for PDE-Constrained Inversion](https://arxiv.org/abs/2612.41307)
-- [Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation](https://arxiv.org/abs/2612.39875)
-- _…10 more_
+- [Black Hole Magnetospheres Resolved with Physics-Informed Neural Networks](https://arxiv.org/abs/2612.43218)
+- [Hybrid Physics-Informed Neural Networks for Learning the Generating Function in Optimal Control](https://arxiv.org/abs/2612.42713)
+- [Parameterized Physics-Informed Learning with a Unified Set-Based Representation Across Physical Parameters and Dimensions](https://arxiv.org/abs/2612.43235)
+- _…9 more_
 
-**Systems Design** (2)
+**Systems Design** (1)
 
-- [Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design](https://arxiv.org/abs/2612.40937)
-- [LLM Personas as Creative Partners: How Synthetic Stakeholder Roles Shape Video-Based Ideation](https://arxiv.org/abs/2612.40674)
+- [MagpieBridge: Multi-Topology-Aware Generative Paths for Integer-Step Exploration of Interior Permanent-Magnet Synchronous Motor Designs](https://arxiv.org/abs/2612.44819)
 
 **Emerging Topics in SEIKM** (12)
 
-- [LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699)
-- [Mission-Time-Constrained SC3 Co-Design for the Internet of Embodied AI Agents](https://arxiv.org/abs/2612.40344)
-- [From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)
+- [From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI](https://arxiv.org/abs/2612.43411)
+- [The Laboratory as a World Model: An Agentic Physical AI Platform for Science](https://arxiv.org/abs/2612.43759)
+- [BIRD: On-Policy Reasoning Distillation for Efficient Embodied AI](https://arxiv.org/abs/2612.42716)
 - _…9 more_
 
-**SEIKM General** (7)
+**SEIKM General** (9)
 
-- [Spatial Resiliency in Cyber-Physical Systems](https://arxiv.org/abs/2612.39841)
-- [Transport closures for charged porous materials](https://arxiv.org/abs/2612.41062)
-- [Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent](https://arxiv.org/abs/2612.40356)
-- _…4 more_
+- [AI-Driven Synthetic Biology and Drug Manufacturing Optimization: A Benchmark for Budgeted Design under Calibrated Uncertainty](https://arxiv.org/abs/2612.44952)
+- [Temperature-Dependent Material Selection for Thermal Protection System Design Using Conditional Variational Autoencoders](https://arxiv.org/abs/2612.43088)
+- [Building a Sustainable Research Data Management Infrastructure: Lessons Learned from a Large Interdisciplinary Materials Science Consortium](https://arxiv.org/abs/2612.42873)
+- _…6 more_
 
 <!-- SEIKM:LATEST:END -->
 
