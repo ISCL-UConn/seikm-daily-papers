@@ -17,55 +17,52 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 29, 2026
+### Latest issue — December 30, 2026
 
-**60** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-29.md)
+**57** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-30.md)
 
-**Informatics for Design and Manufacturing** (12)
+**Informatics for Design and Manufacturing** (14)
 
-- [CADre: Agentic CAD Reverse Engineering via Programmatic Geometry Inspection](https://arxiv.org/abs/2612.41858)
-- [FlowBD-R1: Ontology-guided evidence retrieval for redox flow-battery research](https://arxiv.org/abs/2612.42468)
-- [GrowBrep: Growing Closed B-Rep Shells One Face at a Time under Grammar Constraints](https://arxiv.org/abs/2612.42743)
-- _…9 more_
+- [ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)
+- [AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs](https://arxiv.org/abs/2612.46789)
+- [PECO ontology for food safety domain applied in systems automating systematic literature reviews](https://arxiv.org/abs/2612.46613)
+- _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (4)
+**Design, Simulation and Optimization for Advanced Manufacturing** (2)
 
-- [Residual-Stress Shielding in Brittle Fracture: A Configurational Phase-Field Framework with Diffuse Virtual Crack Extension](https://arxiv.org/abs/2612.43973)
-- [Rapid Prediction of Stiffness, Strength, and Failure Modes for Stretch-Dominated Mechanical Metamaterials](https://arxiv.org/abs/2612.43677)
-- [DRAFTER: Text-Guided Diffusion for Architectural Form Generation with Performance-Driven Refinement via LLM Reparameterization and Evolved Surrogate Models](https://arxiv.org/abs/2612.43595)
-- _…1 more_
+- [Print-ready by design: concurrent optimization of topology and continuous-fiber toolpaths with a neural field](https://arxiv.org/abs/2612.45871)
+- [A structure-preserving projected gradient method with explicit energy control for phase-field topology optimization](https://arxiv.org/abs/2612.45689)
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (10)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (9)
 
-- [WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids](https://arxiv.org/abs/2612.41737)
-- [Next-Gen Car Manufacturing: Optimizing with Deep Reinforcement Learning and Digital Twins](https://arxiv.org/abs/2612.43745)
-- [Physics-Based Actuator Digital Twins for Predicting Joint Motion and Drive Current Across Payloads](https://arxiv.org/abs/2612.42625)
-- _…7 more_
-
-**Engineering Knowledge and Physics-Informed AI/ML** (12)
-
-- [Black Hole Magnetospheres Resolved with Physics-Informed Neural Networks](https://arxiv.org/abs/2612.43218)
-- [Hybrid Physics-Informed Neural Networks for Learning the Generating Function in Optimal Control](https://arxiv.org/abs/2612.42713)
-- [Parameterized Physics-Informed Learning with a Unified Set-Based Representation Across Physical Parameters and Dimensions](https://arxiv.org/abs/2612.43235)
-- _…9 more_
-
-**Systems Design** (1)
-
-- [MagpieBridge: Multi-Topology-Aware Generative Paths for Integer-Step Exploration of Interior Permanent-Magnet Synchronous Motor Designs](https://arxiv.org/abs/2612.44819)
-
-**Emerging Topics in SEIKM** (12)
-
-- [From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI](https://arxiv.org/abs/2612.43411)
-- [The Laboratory as a World Model: An Agentic Physical AI Platform for Science](https://arxiv.org/abs/2612.43759)
-- [BIRD: On-Policy Reasoning Distillation for Efficient Embodied AI](https://arxiv.org/abs/2612.42716)
-- _…9 more_
-
-**SEIKM General** (9)
-
-- [AI-Driven Synthetic Biology and Drug Manufacturing Optimization: A Benchmark for Budgeted Design under Calibrated Uncertainty](https://arxiv.org/abs/2612.44952)
-- [Temperature-Dependent Material Selection for Thermal Protection System Design Using Conditional Variational Autoencoders](https://arxiv.org/abs/2612.43088)
-- [Building a Sustainable Research Data Management Infrastructure: Lessons Learned from a Large Interdisciplinary Materials Science Consortium](https://arxiv.org/abs/2612.42873)
+- [Capacity of Collaborative and Multitasking Stochastic Processes](https://arxiv.org/abs/2612.46685)
+- [CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models](https://arxiv.org/abs/2612.46493)
+- [Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin](https://arxiv.org/abs/2612.45470)
 - _…6 more_
+
+**Engineering Knowledge and Physics-Informed AI/ML** (14)
+
+- [A two-level graph-kernel Fourier neural operator for multiscale operator learning](https://arxiv.org/abs/2612.45564)
+- [KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning](https://arxiv.org/abs/2612.45743)
+- [Operator Approximation Methods for Nonlinear Filtering](https://arxiv.org/abs/2612.46039)
+- _…11 more_
+
+**Systems Design** (2)
+
+- [Reducing the expected cost of robot morphology-control co-design via progress-aware joint optimization](https://arxiv.org/abs/2612.46706)
+- [SurfaceGen: Surface-by-Surface Lens Design and Continuation with Ray-Tracing Feedback](https://arxiv.org/abs/2612.46196)
+
+**Emerging Topics in SEIKM** (14)
+
+- [BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224)
+- [Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning](https://arxiv.org/abs/2612.46278)
+- [RegICL: In-Context Robot Learning with Region-Level Retrieval](https://arxiv.org/abs/2612.46574)
+- _…11 more_
+
+**SEIKM General** (2)
+
+- [Optimization on Affine-Transversal Hilbert Submanifolds: Part II -- Applications to Inextensible Elastic Rods](https://arxiv.org/abs/2612.46651)
+- [A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation](https://arxiv.org/abs/2612.45861)
 
 <!-- SEIKM:LATEST:END -->
 
