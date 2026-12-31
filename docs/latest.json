@@ -1,1047 +1,680 @@
 {
  "issue": {
-  "date": "2026-12-30",
-  "number": 69,
-  "count": 57,
-  "scanned": 725,
-  "generated": "2026-12-30 23:01 UTC"
+  "date": "2026-12-31",
+  "number": 70,
+  "count": 41,
+  "scanned": 781,
+  "generated": "2026-12-31 18:00 UTC"
  },
  "papers": [
   {
-   "id": "2612.45564",
-   "title": "A two-level graph-kernel Fourier neural operator for multiscale operator learning",
+   "id": "2612.48057",
+   "title": "Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents",
    "authors": [
-    "Yeyu Zhang",
-    "Changhong Mou"
+    "Viet-Cuong Huynh",
+    "Ho Chi Minh City",
+    "Vietnam)",
+    "Han Vu",
+    "Phat Nguyen",
+    "Tai Huynh"
    ],
-   "abs_url": "https://arxiv.org/abs/2612.45564",
-   "pdf_url": "https://arxiv.org/pdf/2612.45564",
-   "topic": "SEIKM-05",
-   "secondary_topics": [],
-   "score": 16.176,
-   "rank_score": 16.176,
-   "primary_category": "cs.LG",
-   "why": null
-  },
-  {
-   "id": "2612.45743",
-   "title": "KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning",
-   "authors": [
-    "Seth Dale",
-    "Carolyn Koh",
-    "Dinesh Mehta"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45743",
-   "pdf_url": "https://arxiv.org/pdf/2612.45743",
-   "topic": "SEIKM-05",
-   "secondary_topics": [],
-   "score": 13.98,
-   "rank_score": 13.98,
-   "primary_category": "cs.LG",
-   "why": null
-  },
-  {
-   "id": "2612.46039",
-   "title": "Operator Approximation Methods for Nonlinear Filtering",
-   "authors": [
-    "Xiaopei Jiao"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46039",
-   "pdf_url": "https://arxiv.org/pdf/2612.46039",
-   "topic": "SEIKM-05",
-   "secondary_topics": [],
-   "score": 9.95,
-   "rank_score": 9.95,
-   "primary_category": "math.OC",
-   "why": null
-  },
-  {
-   "id": "2612.45871",
-   "title": "Print-ready by design: concurrent optimization of topology and continuous-fiber toolpaths with a neural field",
-   "authors": [
-    "Tao Xu",
-    "Xiaodong Huang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45871",
-   "pdf_url": "https://arxiv.org/pdf/2612.45871",
-   "topic": "SEIKM-03",
-   "secondary_topics": [],
-   "score": 9.168,
-   "rank_score": 9.168,
-   "primary_category": "cs.CE",
-   "why": null
-  },
-  {
-   "id": "2612.45556",
-   "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
-   "authors": [
-    "Guangrui Xie"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45556",
-   "pdf_url": "https://arxiv.org/pdf/2612.45556",
+   "abs_url": "https://arxiv.org/abs/2612.48057",
+   "pdf_url": "https://arxiv.org/pdf/2612.48057",
    "topic": "SEIKM-02",
    "secondary_topics": [],
-   "score": 11.088,
-   "rank_score": 8.782,
-   "primary_category": "cs.AI",
-   "why": null
-  },
-  {
-   "id": "2612.46224",
-   "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
-   "authors": [
-    "Dahui Gao",
-    "Kewei Shi",
-    "Meishan Guo",
-    "Lu Liu",
-    "Ruonan Wu",
-    "Xiangrui Hou",
-    "Jiayi Zhou",
-    "Chaozhuo Li",
-    "Chenhao Yu",
-    "Yaodong Yang",
-    "Wei Cui",
-    "Bowen Qin",
-    "Xi Wang",
-    "Jiakang Liu",
-    "Wenxuan Song",
-    "Boyuan Chen",
-    "Yuhao Zhang",
-    "Huanran Wang",
-    "Huan Yang",
-    "Shaqi Luo",
-    "Guocai Yao",
-    "Pengwei Wang",
-    "Zhiwei Yu",
-    "Yance Jiao",
-    "Zhe Lin",
-    "Haoyu Zhu",
-    "Guozheng Li",
-    "Bingqing Wei",
-    "Yuanchen Su",
-    "Junyang Shu",
-    "Yuanzhi Liu",
-    "Shuo Zhang",
-    "Yuxuan Zhang",
-    "Ruining Chang",
-    "Tairan Peng",
-    "Jingbin Wang",
-    "Yufei Liao",
-    "Changwen Dong",
-    "Yongtao Wang",
-    "Kongming Liang",
-    "Zheqi He",
-    "Xuejing Li",
-    "Ying Liu",
-    "Jingshu Zheng",
-    "Haiyu Xu",
-    "Wenting Zhang",
-    "Borong Zhang",
-    "Tianlin Huo",
-    "Ziyuan He",
-    "Yuwan Liu",
-    "Zhaoxing Ren",
-    "Chenyang Zhao",
-    "Boning Zhao",
-    "Ruoxuan Feng",
-    "Di Hu",
-    "Wanyue Zhang",
-    "Shuo Ren",
-    "Han Dong",
-    "Zhi Lu",
-    "Yang Yang",
-    "Qiwei Ye",
-    "Chongxuan Li",
-    "Hongyang Li",
-    "Huazhe Xu",
-    "Bo An",
-    "Jun Wang",
-    "Yonghua Lin",
-    "Zhongyuan Wang",
-    "Tiejun Huang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46224",
-   "pdf_url": "https://arxiv.org/pdf/2612.46224",
-   "topic": "SEIKM-07",
-   "secondary_topics": [],
-   "score": 11.07,
-   "rank_score": 8.753,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.46278",
-   "title": "Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning",
-   "authors": [
-    "Jian Kim",
-    "Sinjae Kang",
-    "JaeHyeok Doo",
-    "Kimin Lee"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46278",
-   "pdf_url": "https://arxiv.org/pdf/2612.46278",
-   "topic": "SEIKM-07",
-   "secondary_topics": [],
-   "score": 9.475,
-   "rank_score": 8.415,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.45689",
-   "title": "A structure-preserving projected gradient method with explicit energy control for phase-field topology optimization",
-   "authors": [
-    "Guanghua Ji"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45689",
-   "pdf_url": "https://arxiv.org/pdf/2612.45689",
-   "topic": "SEIKM-03",
-   "secondary_topics": [],
-   "score": 8.275,
-   "rank_score": 8.275,
-   "primary_category": "math.NA",
-   "why": null
-  },
-  {
-   "id": "2612.46789",
-   "title": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
-   "authors": [
-    "Jiujiu Chen",
-    "Yazheng Liu",
-    "Sihong Xie",
-    "Hui Xiong"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46789",
-   "pdf_url": "https://arxiv.org/pdf/2612.46789",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 7.968,
-   "rank_score": 7.968,
-   "primary_category": "cs.AI",
-   "why": null
-  },
-  {
-   "id": "2612.45763",
-   "title": "Conditional uncertainty quantification and reliability analysis of corrosion initiation time for reinforcing steel under chloride ingress: A PCE-KCQ method",
-   "authors": [
-    "Feng Wu",
-    "Xuanlong Wu",
-    "Shizhong Liang",
-    "Jianhua Pang",
-    "Yansong Guo"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45763",
-   "pdf_url": "https://arxiv.org/pdf/2612.45763",
-   "topic": "SEIKM-05",
-   "secondary_topics": [],
-   "score": 7.2,
-   "rank_score": 7.2,
-   "primary_category": "cs.CE",
-   "why": null
-  },
-  {
-   "id": "2612.45453",
-   "title": "Physics-Informed Randomly Masked Observers for CBF-Based UAV Control Under Continuous Measurement Loss and Model Mismatch",
-   "authors": [
-    "Guanlin Wu",
-    "Sounghwan Hwang",
-    "Yifan Guo",
-    "Kartik A. Pant",
-    "Minhyun Cho",
-    "Inseok Hwang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45453",
-   "pdf_url": "https://arxiv.org/pdf/2612.45453",
-   "topic": "SEIKM-05",
-   "secondary_topics": [],
-   "score": 6.96,
-   "rank_score": 6.96,
-   "primary_category": "eess.SY",
-   "why": null
-  },
-  {
-   "id": "2612.45835",
-   "title": "Adaptive operator inference via transport of learned dynamics across evolving subspaces",
-   "authors": [
-    "Amirpasha Hedayat",
-    "Laura Balzano",
-    "Karthik Duraisamy"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45835",
-   "pdf_url": "https://arxiv.org/pdf/2612.45835",
-   "topic": "SEIKM-05",
-   "secondary_topics": [
-    "SEIKM-04"
-   ],
-   "score": 6.913,
-   "rank_score": 6.913,
-   "primary_category": "math.NA",
-   "why": null
-  },
-  {
-   "id": "2612.46613",
-   "title": "PECO ontology for food safety domain applied in systems automating systematic literature reviews",
-   "authors": [
-    "Rados\u0142aw Pytlak",
-    "Barbara Bukhvalova",
-    "Bart\u0142omiej Fajdek",
-    "Danica Grahek-Ogden",
-    "Marek \u0141atuszko",
-    "Jacek Postupolski",
-    "Anna Wr\u00f3blewska"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46613",
-   "pdf_url": "https://arxiv.org/pdf/2612.46613",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 6.864,
-   "rank_score": 6.864,
-   "primary_category": "cs.IR",
-   "why": null
-  },
-  {
-   "id": "2612.46899",
-   "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
-   "authors": [
-    "Jingxian Shuai",
-    "Xiaobin Tan",
-    "Qirui Chen",
-    "Xufei Su",
-    "Quanxu Zhou",
-    "Dianmo Sheng",
-    "Shuangwu Chen"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46899",
-   "pdf_url": "https://arxiv.org/pdf/2612.46899",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 9.36,
-   "rank_score": 6.258,
-   "primary_category": "cs.AI",
-   "why": null
-  },
-  {
-   "id": "2612.46719",
-   "title": "When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators",
-   "authors": [
-    "Kyosuke Takami",
-    "Masahiko Haruno"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46719",
-   "pdf_url": "https://arxiv.org/pdf/2612.46719",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 9.36,
-   "rank_score": 6.258,
-   "primary_category": "cs.SI",
-   "why": null
-  },
-  {
-   "id": "2612.45585",
-   "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
-   "authors": [
-    "Letian Ai",
-    "Aravindan Kolandaivelu",
-    "Junichi Tokuda",
-    "Yue Chen"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45585",
-   "pdf_url": "https://arxiv.org/pdf/2612.45585",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 9.36,
-   "rank_score": 6.258,
-   "primary_category": "cs.CV",
-   "why": null
-  },
-  {
-   "id": "2612.46102",
-   "title": "Derivative-Informed Operator Learning without Derivative Data",
-   "authors": [
-    "Lianghao Cao",
-    "Daniel Zhengyu Huang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46102",
-   "pdf_url": "https://arxiv.org/pdf/2612.46102",
-   "topic": "SEIKM-05",
-   "secondary_topics": [],
-   "score": 9.36,
-   "rank_score": 6.258,
-   "primary_category": "cs.LG",
-   "why": null
-  },
-  {
-   "id": "2612.46574",
-   "title": "RegICL: In-Context Robot Learning with Region-Level Retrieval",
-   "authors": [
-    "Ningwei Bai",
-    "Zonghao Yan",
-    "Jiarui Li",
-    "Liuhaichen Yang",
-    "Bojun Long",
-    "Hanbo Ma",
-    "Yi Dong",
-    "Zezhi Tang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46574",
-   "pdf_url": "https://arxiv.org/pdf/2612.46574",
-   "topic": "SEIKM-07",
-   "secondary_topics": [],
-   "score": 9.168,
-   "rank_score": 6.004,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.46521",
-   "title": "DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding",
-   "authors": [
-    "Yanyan Zhang",
-    "Xinpeng Li",
-    "Wang Yang",
-    "Chaoda Song",
-    "Shouren Wang",
-    "Mohsen Hariri",
-    "Debargha Ganguly",
-    "Kai Ye",
-    "Vipin Chaudhary",
-    "Yu Yin"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46521",
-   "pdf_url": "https://arxiv.org/pdf/2612.46521",
-   "topic": "SEIKM-07",
-   "secondary_topics": [],
-   "score": 9.091,
-   "rank_score": 5.903,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.47067",
-   "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
-   "authors": [
-    "Akilan Ramasamy",
-    "Leonardo Matone",
-    "Jorge Vega Bazantes",
-    "Huibo Cao",
-    "Daniel B. Straus",
-    "Aron Culotta",
-    "Jianwei Sun",
-    "Ruiqi Zhang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.47067",
-   "pdf_url": "https://arxiv.org/pdf/2612.47067",
-   "topic": "SEIKM-05",
-   "secondary_topics": [],
-   "score": 5.718,
-   "rank_score": 5.718,
-   "primary_category": "cond-mat.supr-con",
-   "why": null
-  },
-  {
-   "id": "2612.46685",
-   "title": "Capacity of Collaborative and Multitasking Stochastic Processes",
-   "authors": [
-    "Yuhong Shi",
-    "Zhichao Feng"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46685",
-   "pdf_url": "https://arxiv.org/pdf/2612.46685",
-   "topic": "SEIKM-04",
-   "secondary_topics": [],
-   "score": 6.174,
-   "rank_score": 5.61,
-   "primary_category": "math.OC",
-   "why": null
-  },
-  {
-   "id": "2612.46962",
-   "title": "First-order propagation of subspace-induced uncertainty in parameter estimation using stochastic reduced-order models for linear steady and transient problems",
-   "authors": [
-    "Hyeonbin Moon",
-    "Hanbin Cho",
-    "Jecheon Yu",
-    "Yongsu Jung",
-    "Seunghwa Ryu"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46962",
-   "pdf_url": "https://arxiv.org/pdf/2612.46962",
-   "topic": "SEIKM-05",
-   "secondary_topics": [
-    "SEIKM-04"
-   ],
-   "score": 6.0,
-   "rank_score": 5.451,
-   "primary_category": "math.NA",
-   "why": null
-  },
-  {
-   "id": "2612.46493",
-   "title": "CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models",
-   "authors": [
-    "Xinpei Gao"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46493",
-   "pdf_url": "https://arxiv.org/pdf/2612.46493",
-   "topic": "SEIKM-04",
-   "secondary_topics": [],
-   "score": 5.16,
-   "rank_score": 5.16,
-   "primary_category": "cs.AI",
-   "why": null
-  },
-  {
-   "id": "2612.45470",
-   "title": "Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin",
-   "authors": [
-    "Simon Cowling"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45470",
-   "pdf_url": "https://arxiv.org/pdf/2612.45470",
-   "topic": "SEIKM-04",
-   "secondary_topics": [],
-   "score": 6.0,
-   "rank_score": 5.143,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.46748",
-   "title": "A Field-Validated Framework Integrating Digital Twins and Augmented Reality for Pedestrian Blind-Spot Safety Assistance",
-   "authors": [
-    "Tao Yu",
-    "Kaito Morita",
-    "Kei Sakaguchi",
-    "Firooz B. Saghezchi",
-    "Haris Gacanin"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46748",
-   "pdf_url": "https://arxiv.org/pdf/2612.46748",
-   "topic": "SEIKM-04",
-   "secondary_topics": [
-    "SEIKM-07"
-   ],
-   "score": 6.0,
-   "rank_score": 5.143,
-   "primary_category": "cs.NI",
-   "why": null
-  },
-  {
-   "id": "2612.46047",
-   "title": "TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation",
-   "authors": [
-    "Shilin Zhu",
-    "Xincheng Yang",
-    "Haonan Jiang",
-    "Hang Sheng",
-    "Jingyi Wu",
-    "Boyan Li",
-    "Qingdong Xu",
-    "Chengpeng Quan",
-    "Zhengxue Cheng",
-    "Daolin Ma"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46047",
-   "pdf_url": "https://arxiv.org/pdf/2612.46047",
-   "topic": "SEIKM-07",
-   "secondary_topics": [],
-   "score": 8.4,
-   "rank_score": 5.04,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.46877",
-   "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
-   "authors": [
-    "Hiroki Ishizuka",
-    "Chiaki Ishiguro"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46877",
-   "pdf_url": "https://arxiv.org/pdf/2612.46877",
-   "topic": "SEIKM-07",
-   "secondary_topics": [],
-   "score": 8.4,
-   "rank_score": 5.04,
-   "primary_category": "cs.HC",
-   "why": null
-  },
-  {
-   "id": "2612.46553",
-   "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
-   "authors": [
-    "Abhishek Chauhan",
-    "Jawid Baktash"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46553",
-   "pdf_url": "https://arxiv.org/pdf/2612.46553",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 8.4,
-   "rank_score": 5.04,
-   "primary_category": "cs.CL",
-   "why": null
-  },
-  {
-   "id": "2612.46803",
-   "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
-   "authors": [
-    "Yicheng Shi",
-    "Zhe Wu",
-    "Shiyuan Dong",
-    "Jianrong Cai",
-    "Yirun Sun",
-    "Xintao Chao",
-    "Peibo Sun",
-    "Yunkai Gao",
-    "Fang Chen",
-    "Yan Wang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46803",
-   "pdf_url": "https://arxiv.org/pdf/2612.46803",
-   "topic": "SEIKM-07",
-   "secondary_topics": [],
-   "score": 6.96,
-   "rank_score": 4.94,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.45654",
-   "title": "Latent Twins for Delay Differential Equations",
-   "authors": [
-    "Matthias Chung",
-    "Riley Yizhou Chen",
-    "Yutong Bu"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45654",
-   "pdf_url": "https://arxiv.org/pdf/2612.45654",
-   "topic": "SEIKM-05",
-   "secondary_topics": [],
-   "score": 8.07,
-   "rank_score": 4.842,
-   "primary_category": "cs.LG",
-   "why": null
-  },
-  {
-   "id": "2612.46468",
-   "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
-   "authors": [
-    "Muzammil Behzad"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46468",
-   "pdf_url": "https://arxiv.org/pdf/2612.46468",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 8.16,
-   "rank_score": 4.756,
-   "primary_category": "cs.AI",
-   "why": null
-  },
-  {
-   "id": "2612.46726",
-   "title": "Benchmarking Neural Combinatorial Optimisation against Evolutionary and Local Search Methods for Multi-Objective Optimisation",
-   "authors": [
-    "Yinchu Feng",
-    "Qiuyue Liu",
-    "Zimin Liang",
-    "Chengrui Gao",
-    "Leandro L. Minku",
-    "Chao Qian",
-    "Miqing Li"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46726",
-   "pdf_url": "https://arxiv.org/pdf/2612.46726",
-   "topic": "SEIKM-04",
-   "secondary_topics": [],
-   "score": 8.088,
-   "rank_score": 4.673,
-   "primary_category": "cs.NE",
-   "why": null
-  },
-  {
-   "id": "2612.45982",
-   "title": "One Action Protocol for All Robots",
-   "authors": [
-    "Fengxiaoxiao Li",
-    "Chao Liang",
-    "Xu Huang",
-    "Yufeng Sun",
-    "Ke Chen",
-    "Jianhuan Lai",
-    "Tianyi Ding",
-    "Jiawen Chen",
-    "Zhipeng Zhang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45982",
-   "pdf_url": "https://arxiv.org/pdf/2612.45982",
-   "topic": "SEIKM-07",
-   "secondary_topics": [],
-   "score": 7.22,
-   "rank_score": 4.408,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.45877",
-   "title": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
-   "authors": [
-    "Zecheng Zhang",
-    "Hao Liu",
-    "Yahong Yang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45877",
-   "pdf_url": "https://arxiv.org/pdf/2612.45877",
-   "topic": "SEIKM-05",
-   "secondary_topics": [],
-   "score": 7.663,
-   "rank_score": 4.194,
-   "primary_category": "stat.ML",
-   "why": null
-  },
-  {
-   "id": "2612.45967",
-   "title": "Agentic Control of Post-Drift Evolutionary Adaptation for Streaming Data-Driven Optimization",
-   "authors": [
-    "Yuan-Ting Zhong",
-    "Yue-Jiao Gong",
-    "Ze-Yuan Ma",
-    "Ting Huang",
-    "Jun Zhang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45967",
-   "pdf_url": "https://arxiv.org/pdf/2612.45967",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 7.584,
-   "rank_score": 4.108,
-   "primary_category": "cs.AI",
-   "why": null
-  },
-  {
-   "id": "2612.45862",
-   "title": "Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies",
-   "authors": [
-    "Tong Wang",
-    "Qiang Wang",
-    "Fangyi Jiang",
-    "Donghai Shi"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45862",
-   "pdf_url": "https://arxiv.org/pdf/2612.45862",
-   "topic": "SEIKM-07",
-   "secondary_topics": [],
-   "score": 7.584,
-   "rank_score": 4.108,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.46772",
-   "title": "A Deep Dive into Privileged Critics for Agentic RL",
-   "authors": [
-    "Xintong Zhang",
-    "Yingqi Peng",
-    "Zicheng Liu",
-    "Wenhui Chen",
-    "Shuyi Ouyang",
-    "Zijian Zou",
-    "Guannan Zhang",
-    "Yuwei Wu",
-    "Zhi Gao",
-    "Hongwei Xue"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46772",
-   "pdf_url": "https://arxiv.org/pdf/2612.46772",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 7.584,
-   "rank_score": 4.108,
-   "primary_category": "cs.AI",
-   "why": null
-  },
-  {
-   "id": "2612.45486",
-   "title": "An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study",
-   "authors": [
-    "Johannes Ringwald",
-    "Sami Haddadin"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45486",
-   "pdf_url": "https://arxiv.org/pdf/2612.45486",
-   "topic": "SEIKM-07",
-   "secondary_topics": [],
-   "score": 4.344,
-   "rank_score": 4.106,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.45444",
-   "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
-   "authors": [
-    "Vincent Bezold",
-    "Nathanael Weckerlein",
-    "Felix Schnell",
-    "Alexander Sauer"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45444",
-   "pdf_url": "https://arxiv.org/pdf/2612.45444",
-   "topic": "SEIKM-04",
-   "secondary_topics": [],
-   "score": 4.968,
-   "rank_score": 4.105,
-   "primary_category": "cs.LG",
-   "why": null
-  },
-  {
-   "id": "2612.45755",
-   "title": "CHCVis: An Interactive Visual Analytics System for Multi-Source Cultural Heritage Cross-Validation",
-   "authors": [
-    "Haozhong Liu",
-    "Anzhen Li",
-    "Tianqi Wang",
-    "Xiaoyan Gu",
-    "Yixia Zheng",
-    "Huiru Chen",
-    "Wei Zhang",
-    "Yu Zhao"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45755",
-   "pdf_url": "https://arxiv.org/pdf/2612.45755",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 6.667,
-   "rank_score": 4.0,
-   "primary_category": "cs.HC",
-   "why": null
-  },
-  {
-   "id": "2612.46706",
-   "title": "Reducing the expected cost of robot morphology-control co-design via progress-aware joint optimization",
-   "authors": [
-    "Woohyun Byun",
-    "Sungwon Lim",
-    "Woochul Nam"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46706",
-   "pdf_url": "https://arxiv.org/pdf/2612.46706",
-   "topic": "SEIKM-06",
-   "secondary_topics": [],
-   "score": 3.96,
-   "rank_score": 3.945,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.46123",
-   "title": "Online Learning of Reliable Shortest Paths: A Combinatorial Bandit Approach",
-   "authors": [
-    "Hins Hu",
-    "Samitha Samaranayake",
-    "Hongyi Jiang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46123",
-   "pdf_url": "https://arxiv.org/pdf/2612.46123",
-   "topic": "SEIKM-04",
-   "secondary_topics": [],
-   "score": 4.2,
-   "rank_score": 3.925,
-   "primary_category": "cs.LG",
-   "why": null
-  },
-  {
-   "id": "2612.46347",
-   "title": "Energy-based modelling of a coupled tendon-driven robot finger with locking friction: identification from built-in sensors and prediction of contact behaviour on the Shadow Dexterous Hand",
-   "authors": [
-    "Rajmeet Singh",
-    "Manveen Kaur",
-    "Shahpour Alirezaee"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46347",
-   "pdf_url": "https://arxiv.org/pdf/2612.46347",
-   "topic": "SEIKM-07",
-   "secondary_topics": [],
-   "score": 3.96,
-   "rank_score": 3.743,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.45560",
-   "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
-   "authors": [
-    "Xuan Chen",
-    "Shuo Wang",
-    "Yi Zhang",
-    "Wendy Jung",
-    "Rui Song",
-    "Hengrui Cai",
-    "Wei Zhang",
-    "Di Zeng",
-    "Vincent Gao"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45560",
-   "pdf_url": "https://arxiv.org/pdf/2612.45560",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 7.2,
-   "rank_score": 3.703,
-   "primary_category": "cs.AI",
-   "why": null
-  },
-  {
-   "id": "2612.45895",
-   "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
-   "authors": [
-    "Xiangyu Wen",
-    "Xuchen Li",
-    "Ronald Hagan",
-    "Ning Wang",
-    "Kaixiong Zhou"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45895",
-   "pdf_url": "https://arxiv.org/pdf/2612.45895",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 7.2,
-   "rank_score": 3.703,
-   "primary_category": "cs.AI",
-   "why": null
-  },
-  {
-   "id": "2612.45906",
-   "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
-   "authors": [
-    "Yinbo Yu",
-    "Jiehao Zhang",
-    "Jing Fang",
-    "Sai Xu",
-    "Chunwei Tian",
-    "Qi Zhu"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45906",
-   "pdf_url": "https://arxiv.org/pdf/2612.45906",
-   "topic": "SEIKM-02",
-   "secondary_topics": [],
-   "score": 7.2,
-   "rank_score": 3.703,
-   "primary_category": "cs.AI",
-   "why": null
-  },
-  {
-   "id": "2612.45572",
-   "title": "Agentic Interactive Real-to-Sim for Robotic Manipulation",
-   "authors": [
-    "Jiaxin Yang",
-    "Zofie Christian",
-    "Pranay Thangeda",
-    "Wanxin Jin",
-    "Yifan Zhu"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.45572",
-   "pdf_url": "https://arxiv.org/pdf/2612.45572",
-   "topic": "SEIKM-07",
-   "secondary_topics": [
-    "SEIKM-02"
-   ],
-   "score": 6.864,
-   "rank_score": 3.702,
-   "primary_category": "cs.RO",
-   "why": null
-  },
-  {
-   "id": "2612.46651",
-   "title": "Optimization on Affine-Transversal Hilbert Submanifolds: Part II -- Applications to Inextensible Elastic Rods",
-   "authors": [
-    "Yongcun Song",
-    "Luhao Xue",
-    "Xiaoming Yuan",
-    "Hangrui Yue"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46651",
-   "pdf_url": "https://arxiv.org/pdf/2612.46651",
-   "topic": "SEIKM-GEN",
-   "secondary_topics": [],
-   "score": 3.564,
-   "rank_score": 3.564,
-   "primary_category": "math.OC",
-   "why": null
-  },
-  {
-   "id": "2612.46128",
-   "title": "From Continuous PDEs to Floating-Point Solvers: An Empirical Study of Metamorphic Relation Preservation",
-   "authors": [
-    "Meng Li",
-    "Xiaohua Yang",
-    "Jie Liu",
-    "Shiyu Yan",
-    "Long Ding"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46128",
-   "pdf_url": "https://arxiv.org/pdf/2612.46128",
-   "topic": "SEIKM-05",
-   "secondary_topics": [],
-   "score": 3.48,
-   "rank_score": 3.48,
+   "score": 11.184,
+   "rank_score": 11.184,
    "primary_category": "cs.SE",
    "why": null
   },
   {
-   "id": "2612.45861",
-   "title": "A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation",
+   "id": "2612.47590",
+   "title": "Learning complex magnetocrystalline anisotropy energy landscapes with physics-informed uncertainty-aware machine learning",
    "authors": [
-    "Tinghua Zhang",
-    "Zihan Jia",
-    "Zhiying Li",
-    "Zewen Niu",
-    "Ruiyang Zhang",
-    "Bingyan Fang",
-    "Yifeng Li",
-    "Jarinyagon Chantawannakul",
-    "Wu Yuan"
+    "Rishabh S. Udeshi",
+    "Supantha Dey",
+    "Paul C. Canfield",
+    "Yaroslav Mudryk",
+    "Ratul Chowdhury",
+    "Prashant Singh"
    ],
-   "abs_url": "https://arxiv.org/abs/2612.45861",
-   "pdf_url": "https://arxiv.org/pdf/2612.45861",
-   "topic": "SEIKM-GEN",
+   "abs_url": "https://arxiv.org/abs/2612.47590",
+   "pdf_url": "https://arxiv.org/pdf/2612.47590",
+   "topic": "SEIKM-05",
    "secondary_topics": [],
-   "score": 3.468,
-   "rank_score": 3.436,
+   "score": 9.782,
+   "rank_score": 9.782,
+   "primary_category": "cond-mat.mtrl-sci",
+   "why": null
+  },
+  {
+   "id": "2612.47875",
+   "title": "DeepONet-based robust topology optimization under uncertainty",
+   "authors": [
+    "Jing Li",
+    "Olga Mula",
+    "Helin Gong",
+    "Shengfeng Zhu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47875",
+   "pdf_url": "https://arxiv.org/pdf/2612.47875",
+   "topic": "SEIKM-03",
+   "secondary_topics": [
+    "SEIKM-05"
+   ],
+   "score": 8.774,
+   "rank_score": 8.774,
+   "primary_category": "math.OC",
+   "why": null
+  },
+  {
+   "id": "2612.47922",
+   "title": "BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws",
+   "authors": [
+    "Anju Bedwal",
+    "Naga Raju Gande",
+    "Alexander Heinlein"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47922",
+   "pdf_url": "https://arxiv.org/pdf/2612.47922",
+   "topic": "SEIKM-05",
+   "secondary_topics": [],
+   "score": 10.873,
+   "rank_score": 8.444,
+   "primary_category": "physics.flu-dyn",
+   "why": null
+  },
+  {
+   "id": "2612.47277",
+   "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "authors": [
+    "Puyu Wang",
+    "Yishun Lu",
+    "Hang Dong",
+    "Donna Kurtz",
+    "David De Roure"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47277",
+   "pdf_url": "https://arxiv.org/pdf/2612.47277",
+   "topic": "SEIKM-02",
+   "secondary_topics": [
+    "SEIKM-07"
+   ],
+   "score": 8.4,
+   "rank_score": 8.4,
+   "primary_category": "cs.AI",
+   "why": null
+  },
+  {
+   "id": "2612.47917",
+   "title": "RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks",
+   "authors": [
+    "Dooyeol Koh",
+    "Yeong Sang Park",
+    "Jieyeon Woo",
+    "Yerin Kim",
+    "Sungho Jung",
+    "Chang-Hyun Kim",
+    "Byungtae Ahn",
+    "Jae-Won Im",
+    "Jeong-Jung Kim"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47917",
+   "pdf_url": "https://arxiv.org/pdf/2612.47917",
+   "topic": "SEIKM-07",
+   "secondary_topics": [
+    "SEIKM-02",
+    "SEIKM-04"
+   ],
+   "score": 10.627,
+   "rank_score": 8.067,
    "primary_category": "cs.RO",
    "why": null
   },
   {
-   "id": "2612.46056",
-   "title": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
+   "id": "2612.47513",
+   "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
    "authors": [
-    "Yuto Shibata",
-    "Ryo Hachiuma",
-    "Liwei Jiang",
-    "Yu-Chiang Frank Wang",
-    "Yoshimitsu Aoki",
-    "Yusuke Hirota"
+    "Young-Seok Kweon",
+    "Gi-Hwan Shin"
    ],
-   "abs_url": "https://arxiv.org/abs/2612.46056",
-   "pdf_url": "https://arxiv.org/pdf/2612.46056",
+   "abs_url": "https://arxiv.org/abs/2612.47513",
+   "pdf_url": "https://arxiv.org/pdf/2612.47513",
+   "topic": "SEIKM-02",
+   "secondary_topics": [],
+   "score": 10.627,
+   "rank_score": 8.067,
+   "primary_category": "cs.CL",
+   "why": null
+  },
+  {
+   "id": "2612.47326",
+   "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
+   "authors": [
+    "Yuefei Chen",
+    "Tao Jiang",
+    "Eric Chen",
+    "Bryan Tor",
+    "Xiaodong Lin",
+    "Ruixiang Tang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47326",
+   "pdf_url": "https://arxiv.org/pdf/2612.47326",
+   "topic": "SEIKM-02",
+   "secondary_topics": [],
+   "score": 9.266,
+   "rank_score": 7.942,
+   "primary_category": "cs.CL",
+   "why": null
+  },
+  {
+   "id": "2612.48295",
+   "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
+   "authors": [
+    "Shandong He",
+    "Kenji Ono"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.48295",
+   "pdf_url": "https://arxiv.org/pdf/2612.48295",
+   "topic": "SEIKM-02",
+   "secondary_topics": [],
+   "score": 7.728,
+   "rank_score": 7.728,
+   "primary_category": "cs.AI",
+   "why": null
+  },
+  {
+   "id": "2612.47605",
+   "title": "AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing",
+   "authors": [
+    "Hao Yang",
+    "Zhenyu Zou",
+    "Yufeng Wei"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47605",
+   "pdf_url": "https://arxiv.org/pdf/2612.47605",
+   "topic": "SEIKM-05",
+   "secondary_topics": [
+    "SEIKM-03"
+   ],
+   "score": 7.627,
+   "rank_score": 7.627,
+   "primary_category": "cs.LG",
+   "why": null
+  },
+  {
+   "id": "2612.47596",
+   "title": "Single-precision three-dimensional topology optimization in a web browser with WebGPU",
+   "authors": [
+    "Leonilson Toffoli Pedrini",
+    "Rodolfo G. M. Andrade",
+    "Rafael M. Ferro"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47596",
+   "pdf_url": "https://arxiv.org/pdf/2612.47596",
+   "topic": "SEIKM-03",
+   "secondary_topics": [],
+   "score": 7.344,
+   "rank_score": 7.344,
+   "primary_category": "cs.CE",
+   "why": null
+  },
+  {
+   "id": "2612.47270",
+   "title": "Physics-informed learning of molecular mechanics force fields from first principles",
+   "authors": [
+    "Berkay G\u00fcnes",
+    "Leif Seute",
+    "Jigyasa Nigam",
+    "Frauke Gr\u00e4ter"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47270",
+   "pdf_url": "https://arxiv.org/pdf/2612.47270",
+   "topic": "SEIKM-05",
+   "secondary_topics": [],
+   "score": 7.344,
+   "rank_score": 7.344,
+   "primary_category": "physics.chem-ph",
+   "why": null
+  },
+  {
+   "id": "2612.47634",
+   "title": "Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers",
+   "authors": [
+    "Seungwon Ha",
+    "Mujeen Sung",
+    "Donghee Choi"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47634",
+   "pdf_url": "https://arxiv.org/pdf/2612.47634",
+   "topic": "SEIKM-02",
+   "secondary_topics": [],
+   "score": 7.968,
+   "rank_score": 6.83,
+   "primary_category": "cs.IR",
+   "why": null
+  },
+  {
+   "id": "2612.48022",
+   "title": "Benchmarking and Distilling an LLM-Built 10-K Knowledge Graph",
+   "authors": [
+    "Andrii Shatokhin"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.48022",
+   "pdf_url": "https://arxiv.org/pdf/2612.48022",
+   "topic": "SEIKM-02",
+   "secondary_topics": [],
+   "score": 7.968,
+   "rank_score": 6.83,
+   "primary_category": "cs.CL",
+   "why": null
+  },
+  {
+   "id": "2612.47982",
+   "title": "Return on Technology: A TOGAF-Aligned Reference Architecture for AI-Enabled Digital Twins and Green Energy-as-a-Service",
+   "authors": [
+    "John O.",
+    "Abe"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47982",
+   "pdf_url": "https://arxiv.org/pdf/2612.47982",
+   "topic": "SEIKM-04",
+   "secondary_topics": [],
+   "score": 6.0,
+   "rank_score": 6.0,
+   "primary_category": "cs.DC",
+   "why": null
+  },
+  {
+   "id": "2612.47202",
+   "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "authors": [
+    "Guoyuan Liu",
+    "Aleksandr Poliukhin",
+    "Junfeng Qiao",
+    "Nicola Marzari"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47202",
+   "pdf_url": "https://arxiv.org/pdf/2612.47202",
+   "topic": "SEIKM-02",
+   "secondary_topics": [],
+   "score": 6.0,
+   "rank_score": 6.0,
+   "primary_category": "cs.AI",
+   "why": null
+  },
+  {
+   "id": "2612.48312",
+   "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+   "authors": [
+    "Rongkang Chen",
+    "Yuchen Kang",
+    "Lei Yi"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.48312",
+   "pdf_url": "https://arxiv.org/pdf/2612.48312",
+   "topic": "SEIKM-02",
+   "secondary_topics": [
+    "SEIKM-07"
+   ],
+   "score": 6.0,
+   "rank_score": 6.0,
+   "primary_category": "cs.RO",
+   "why": null
+  },
+  {
+   "id": "2612.47916",
+   "title": "RASP: Recovery-Aware Scheduling and Planning for Mobile Manipulation under Task Insertion",
+   "authors": [
+    "Hao Yang",
+    "Zhixuan Zhao",
+    "Weiming Tang",
+    "Xiaoshi Li",
+    "Yunxiao Shan"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47916",
+   "pdf_url": "https://arxiv.org/pdf/2612.47916",
+   "topic": "SEIKM-07",
+   "secondary_topics": [
+    "SEIKM-04"
+   ],
+   "score": 6.48,
+   "rank_score": 5.999,
+   "primary_category": "cs.RO",
+   "why": null
+  },
+  {
+   "id": "2612.47914",
+   "title": "Beyond Expensive Simulations: Trustworthy Machine Learning Surrogates for Scalable Geophysical Predictions",
+   "authors": [
+    "Justin Seby",
+    "Jarkko Okkonen",
+    "Jaakko Suutala"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47914",
+   "pdf_url": "https://arxiv.org/pdf/2612.47914",
+   "topic": "SEIKM-05",
+   "secondary_topics": [
+    "SEIKM-03"
+   ],
+   "score": 6.266,
+   "rank_score": 5.693,
+   "primary_category": "cs.LG",
+   "why": null
+  },
+  {
+   "id": "2612.47824",
+   "title": "Quantifying numerical uncertainty in lattice thermal conductivity predictions",
+   "authors": [
+    "Xinglei Zhao",
+    "Zeyu Liu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47824",
+   "pdf_url": "https://arxiv.org/pdf/2612.47824",
+   "topic": "SEIKM-05",
+   "secondary_topics": [],
+   "score": 6.02,
+   "rank_score": 5.626,
+   "primary_category": "cond-mat.mtrl-sci",
+   "why": null
+  },
+  {
+   "id": "2612.47239",
+   "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+   "authors": [
+    "R. Sala"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47239",
+   "pdf_url": "https://arxiv.org/pdf/2612.47239",
+   "topic": "SEIKM-05",
+   "secondary_topics": [
+    "SEIKM-03"
+   ],
+   "score": 7.627,
+   "rank_score": 5.622,
+   "primary_category": "cs.LG",
+   "why": null
+  },
+  {
+   "id": "2612.47772",
+   "title": "Computational Design of Visuotactile Lattices",
+   "authors": [
+    "Zhiyong He",
+    "Chun Yuan",
+    "Zixuan Lu",
+    "Yanjia Huang",
+    "Dewen Guo",
+    "Chenfanfu Jiang",
+    "Yin Yang"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47772",
+   "pdf_url": "https://arxiv.org/pdf/2612.47772",
+   "topic": "SEIKM-03",
+   "secondary_topics": [],
+   "score": 5.491,
+   "rank_score": 5.491,
+   "primary_category": "cs.GR",
+   "why": null
+  },
+  {
+   "id": "2612.47823",
+   "title": "DRK-Flow: Physics-Guided Online Multimodal Motion Planning for Rod-Driven Bioprinting Continuum Robots",
+   "authors": [
+    "Xinyu Li",
+    "Qian Tang",
+    "Fengyang Lan",
+    "Hongliang Ren",
+    "Cesare Stefanini",
+    "Jian S. Dai",
+    "Ying Zhang",
+    "Ke Wu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47823",
+   "pdf_url": "https://arxiv.org/pdf/2612.47823",
+   "topic": "SEIKM-05",
+   "secondary_topics": [],
+   "score": 8.275,
+   "rank_score": 4.891,
+   "primary_category": "cs.RO",
+   "why": null
+  },
+  {
+   "id": "2612.47318",
+   "title": "Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System",
+   "authors": [
+    "Wenxi Gan",
+    "Fan Gao",
+    "Cong Cao",
+    "Fenglei Fan"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47318",
+   "pdf_url": "https://arxiv.org/pdf/2612.47318",
+   "topic": "SEIKM-02",
+   "secondary_topics": [],
+   "score": 8.16,
+   "rank_score": 4.756,
+   "primary_category": "cs.MA",
+   "why": null
+  },
+  {
+   "id": "2612.47337",
+   "title": "From graph science to damage-tolerant design of lattice structures",
+   "authors": [
+    "Bilal Sharqi",
+    "Itai Silber",
+    "Carlos E. S. Cesnik",
+    "Nicholas A. Kotov"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47337",
+   "pdf_url": "https://arxiv.org/pdf/2612.47337",
+   "topic": "SEIKM-03",
+   "secondary_topics": [],
+   "score": 5.16,
+   "rank_score": 4.688,
+   "primary_category": "cond-mat.mtrl-sci",
+   "why": null
+  },
+  {
+   "id": "2612.47315",
+   "title": "SailDSE: Selective and Adaptive Intervention with LLMs for Hardware Design Space Exploration",
+   "authors": [
+    "Xinhang Guo",
+    "Yujie Li",
+    "Chenyu Wang",
+    "Zishen Wan"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47315",
+   "pdf_url": "https://arxiv.org/pdf/2612.47315",
+   "topic": "SEIKM-06",
+   "secondary_topics": [
+    "SEIKM-02"
+   ],
+   "score": 7.728,
+   "rank_score": 4.637,
+   "primary_category": "cs.AR",
+   "why": null
+  },
+  {
+   "id": "2612.47304",
+   "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+   "authors": [
+    "Ocean Monjur",
+    "Shahriar Kabir Nahin",
+    "Prasant Mohapatra",
+    "Anshuman Chhabra"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47304",
+   "pdf_url": "https://arxiv.org/pdf/2612.47304",
+   "topic": "SEIKM-02",
+   "secondary_topics": [],
+   "score": 7.584,
+   "rank_score": 4.108,
+   "primary_category": "cs.LG",
+   "why": null
+  },
+  {
+   "id": "2612.47760",
+   "title": "A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot",
+   "authors": [
+    "Yichen Jiang",
+    "Tian Lyu",
+    "Hong Cheng",
+    "Jinzheng Dai",
+    "Zhi Zeng",
+    "Qingwei Ji",
+    "Caiyan Qin",
+    "Alois Knoll",
+    "Fan Mo"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47760",
+   "pdf_url": "https://arxiv.org/pdf/2612.47760",
    "topic": "SEIKM-07",
    "secondary_topics": [],
-   "score": 6.864,
-   "rank_score": 3.412,
+   "score": 5.275,
+   "rank_score": 3.975,
+   "primary_category": "cs.RO",
+   "why": null
+  },
+  {
+   "id": "2612.48208",
+   "title": "TetrisDog XR: Evidence-Based Human Supervision for Physical AI and Embodied Robots",
+   "authors": [
+    "Zoe Li",
+    "Andy Peng",
+    "Qianshi Zou",
+    "Xu Chen"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.48208",
+   "pdf_url": "https://arxiv.org/pdf/2612.48208",
+   "topic": "SEIKM-07",
+   "secondary_topics": [],
+   "score": 6.96,
+   "rank_score": 3.937,
+   "primary_category": "cs.HC",
+   "why": null
+  },
+  {
+   "id": "2612.47199",
+   "title": "When cooperative LLM agents self-organize into inefficient societies",
+   "authors": [
+    "Zhanzhan Zhao",
+    "Yilin Jiang",
+    "Haoyang Li",
+    "Zihong Xu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47199",
+   "pdf_url": "https://arxiv.org/pdf/2612.47199",
+   "topic": "SEIKM-02",
+   "secondary_topics": [],
+   "score": 7.2,
+   "rank_score": 3.703,
+   "primary_category": "cs.MA",
+   "why": null
+  },
+  {
+   "id": "2612.47323",
+   "title": "Whose Word Is Worth Checking? Verification and Expressed Support in LLM Agent Societies",
+   "authors": [
+    "Johnny Kozman",
+    "Arushi Waddepalli",
+    "Roshan Santhosh",
+    "Jiwon Jeong",
+    "Ahmed Tariq"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47323",
+   "pdf_url": "https://arxiv.org/pdf/2612.47323",
+   "topic": "SEIKM-02",
+   "secondary_topics": [],
+   "score": 7.2,
+   "rank_score": 3.703,
+   "primary_category": "cs.MA",
+   "why": null
+  },
+  {
+   "id": "2612.47830",
+   "title": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+   "authors": [
+    "Payal Fofadiya",
+    "Darshan Fofadiya",
+    "Kartik Jain",
+    "Sunil Tiwari"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47830",
+   "pdf_url": "https://arxiv.org/pdf/2612.47830",
+   "topic": "SEIKM-02",
+   "secondary_topics": [],
+   "score": 7.2,
+   "rank_score": 3.703,
+   "primary_category": "cs.AI",
+   "why": null
+  },
+  {
+   "id": "2612.48625",
+   "title": "Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes",
+   "authors": [
+    "Sida He"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.48625",
+   "pdf_url": "https://arxiv.org/pdf/2612.48625",
+   "topic": "SEIKM-04",
+   "secondary_topics": [],
+   "score": 3.66,
+   "rank_score": 3.66,
+   "primary_category": "cs.DC",
+   "why": null
+  },
+  {
+   "id": "2612.47401",
+   "title": "A Systematic Study of Long-Context Streaming Audiovisual Memory Representations for Embodied Agents",
+   "authors": [
+    "Haochen Zhang",
+    "Sachit Mahajan",
+    "Omid Alizadeh",
+    "Richard Kim",
+    "Yonatan Bisk",
+    "Luca Carlone"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47401",
+   "pdf_url": "https://arxiv.org/pdf/2612.47401",
+   "topic": "SEIKM-07",
+   "secondary_topics": [],
+   "score": 6.0,
+   "rank_score": 3.6,
    "primary_category": "cs.CV",
    "why": null
   },
   {
-   "id": "2612.45830",
-   "title": "LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
+   "id": "2612.48262",
+   "title": "CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment",
    "authors": [
-    "Guozhong Luo",
-    "Jun Zhang",
-    "Cheng Ge",
-    "Bing Shen",
-    "Lihui Cheng"
+    "Chang Wu",
+    "Yuqi Zhu",
+    "Gang He",
+    "Jiahao Shi",
+    "Guancheng Quan",
+    "Kepeng Xu",
+    "Weiran Wang"
    ],
-   "abs_url": "https://arxiv.org/abs/2612.45830",
-   "pdf_url": "https://arxiv.org/pdf/2612.45830",
+   "abs_url": "https://arxiv.org/abs/2612.48262",
+   "pdf_url": "https://arxiv.org/pdf/2612.48262",
+   "topic": "SEIKM-07",
+   "secondary_topics": [],
+   "score": 6.96,
+   "rank_score": 3.46,
+   "primary_category": "cs.RO",
+   "why": null
+  },
+  {
+   "id": "2612.47704",
+   "title": "TideWAM: A Lightweight World-Action Model with Dynamic Memory Routing for Robotic Manipulation",
+   "authors": [
+    "Wanruo Zhang",
+    "Minyang Li",
+    "Zhiwei Yang",
+    "Xiao Li"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47704",
+   "pdf_url": "https://arxiv.org/pdf/2612.47704",
    "topic": "SEIKM-07",
    "secondary_topics": [],
    "score": 6.864,
@@ -1050,87 +683,94 @@
    "why": null
   },
   {
-   "id": "2612.46479",
-   "title": "Where does learning beat classical solvers on long-range interactions? An equal-accuracy frontier across seven cases",
+   "id": "2612.49000",
+   "title": "Shape optimization of waveguide junctions with Boundary Integral Neural Networks",
    "authors": [
-    "Denis Gueyffier"
+    "Mehdi Elasmi",
+    "Tim Laufer",
+    "Nilo Schwencke",
+    "Willy D\u00f6rfler"
    ],
-   "abs_url": "https://arxiv.org/abs/2612.46479",
-   "pdf_url": "https://arxiv.org/pdf/2612.46479",
-   "topic": "SEIKM-05",
+   "abs_url": "https://arxiv.org/abs/2612.49000",
+   "pdf_url": "https://arxiv.org/pdf/2612.49000",
+   "topic": "SEIKM-03",
    "secondary_topics": [],
    "score": 4.2,
-   "rank_score": 3.24,
-   "primary_category": "cs.LG",
+   "rank_score": 3.096,
+   "primary_category": "math.NA",
    "why": null
   },
   {
-   "id": "2612.46690",
-   "title": "Reservoir History Matching with a Physics-Embedded Residual RNN",
+   "id": "2612.47768",
+   "title": "MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting",
    "authors": [
-    "J. Nagoor Kani"
+    "Chao He",
+    "Bruce X. B. Yu",
+    "YuHao Guo",
+    "Yun Peng",
+    "ChuangWei Liu",
+    "Bo Lu"
    ],
-   "abs_url": "https://arxiv.org/abs/2612.46690",
-   "pdf_url": "https://arxiv.org/pdf/2612.46690",
+   "abs_url": "https://arxiv.org/abs/2612.47768",
+   "pdf_url": "https://arxiv.org/pdf/2612.47768",
    "topic": "SEIKM-05",
-   "secondary_topics": [],
-   "score": 4.344,
-   "rank_score": 3.202,
-   "primary_category": "cs.CE",
-   "why": null
-  },
-  {
-   "id": "2612.46196",
-   "title": "SurfaceGen: Surface-by-Surface Lens Design and Continuation with Ray-Tracing Feedback",
-   "authors": [
-    "Yanghan Zhou",
-    "Weijian Hu",
-    "Xiaolong Qian",
-    "Yao Gao",
-    "Kaiwei Wang"
-   ],
-   "abs_url": "https://arxiv.org/abs/2612.46196",
-   "pdf_url": "https://arxiv.org/pdf/2612.46196",
-   "topic": "SEIKM-06",
    "secondary_topics": [
-    "SEIKM-05"
+    "SEIKM-04"
    ],
-   "score": 5.275,
-   "rank_score": 3.165,
-   "primary_category": "physics.optics",
+   "score": 3.96,
+   "rank_score": 3.093,
+   "primary_category": "cs.CV",
    "why": null
   },
   {
-   "id": "2612.45606",
-   "title": "Identical Schedules with Different Accuracy: Evaluation of Time Quantum Prediction for Round Robin Scheduling Using Cluster Traces",
+   "id": "2612.48780",
+   "title": "QWSim: An Open-Source Framework for Quantum Transport and Operating-Domain Inverse Design of Quantum Cascade Lasers",
    "authors": [
-    "Zachary A. Hampton",
-    "Bilal M. Khan"
+    "Shengguo Yang",
+    "Xiaoxuan He",
+    "Jinzhe Zeng",
+    "Qiangqiang Gu"
    ],
-   "abs_url": "https://arxiv.org/abs/2612.45606",
-   "pdf_url": "https://arxiv.org/pdf/2612.45606",
+   "abs_url": "https://arxiv.org/abs/2612.48780",
+   "pdf_url": "https://arxiv.org/pdf/2612.48780",
+   "topic": "SEIKM-GEN",
+   "secondary_topics": [],
+   "score": 3.271,
+   "rank_score": 3.057,
+   "primary_category": "cond-mat.mtrl-sci",
+   "why": null
+  },
+  {
+   "id": "2612.47820",
+   "title": "DecoDLM: Decoupled Representations and Minimax Scheduling for Continuous Diffusion Language Models",
+   "authors": [
+    "Jiawei Jiang",
+    "Zhaoxiang Zang",
+    "Zhengtao Yu"
+   ],
+   "abs_url": "https://arxiv.org/abs/2612.47820",
+   "pdf_url": "https://arxiv.org/pdf/2612.47820",
    "topic": "SEIKM-04",
    "secondary_topics": [],
    "score": 3.0,
    "rank_score": 3.0,
-   "primary_category": "cs.LG",
+   "primary_category": "cs.CL",
    "why": null
   },
   {
-   "id": "2612.45859",
-   "title": "Optimal Threshold Policy for Deadline Scheduling on Tandem Servers",
+   "id": "2612.47494",
+   "title": "Adaloom: A Self-Improving Autonomous Software Factory with Shared Context and Isolated Execution",
    "authors": [
-    "Liangliang Hao",
-    "Yunjian Xu",
-    "Lang Tong"
+    "Gopi Balasingam",
+    "Karnan Seevaratnam"
    ],
-   "abs_url": "https://arxiv.org/abs/2612.45859",
-   "pdf_url": "https://arxiv.org/pdf/2612.45859",
+   "abs_url": "https://arxiv.org/abs/2612.47494",
+   "pdf_url": "https://arxiv.org/pdf/2612.47494",
    "topic": "SEIKM-04",
    "secondary_topics": [],
    "score": 3.0,
    "rank_score": 3.0,
-   "primary_category": "eess.SY",
+   "primary_category": "cs.SE",
    "why": null
   }
  ]

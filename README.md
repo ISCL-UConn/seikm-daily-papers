@@ -17,52 +17,52 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 30, 2026
+### Latest issue — December 31, 2026
 
-**57** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-30.md)
+**41** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-31.md)
 
 **Informatics for Design and Manufacturing** (14)
 
-- [ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation](https://arxiv.org/abs/2612.45556)
-- [AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs](https://arxiv.org/abs/2612.46789)
-- [PECO ontology for food safety domain applied in systems automating systematic literature reviews](https://arxiv.org/abs/2612.46613)
+- [Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents](https://arxiv.org/abs/2612.48057)
+- [Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)
+- [xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models](https://arxiv.org/abs/2612.47513)
 - _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (2)
+**Design, Simulation and Optimization for Advanced Manufacturing** (5)
 
-- [Print-ready by design: concurrent optimization of topology and continuous-fiber toolpaths with a neural field](https://arxiv.org/abs/2612.45871)
-- [A structure-preserving projected gradient method with explicit energy control for phase-field topology optimization](https://arxiv.org/abs/2612.45689)
+- [DeepONet-based robust topology optimization under uncertainty](https://arxiv.org/abs/2612.47875)
+- [Single-precision three-dimensional topology optimization in a web browser with WebGPU](https://arxiv.org/abs/2612.47596)
+- [Computational Design of Visuotactile Lattices](https://arxiv.org/abs/2612.47772)
+- _…2 more_
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (9)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (4)
 
-- [Capacity of Collaborative and Multitasking Stochastic Processes](https://arxiv.org/abs/2612.46685)
-- [CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models](https://arxiv.org/abs/2612.46493)
-- [Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin](https://arxiv.org/abs/2612.45470)
+- [Return on Technology: A TOGAF-Aligned Reference Architecture for AI-Enabled Digital Twins and Green Energy-as-a-Service](https://arxiv.org/abs/2612.47982)
+- [Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes](https://arxiv.org/abs/2612.48625)
+- [DecoDLM: Decoupled Representations and Minimax Scheduling for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.47820)
+- _…1 more_
+
+**Engineering Knowledge and Physics-Informed AI/ML** (9)
+
+- [Learning complex magnetocrystalline anisotropy energy landscapes with physics-informed uncertainty-aware machine learning](https://arxiv.org/abs/2612.47590)
+- [BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws](https://arxiv.org/abs/2612.47922)
+- [AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing](https://arxiv.org/abs/2612.47605)
 - _…6 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (14)
+**Systems Design** (1)
 
-- [A two-level graph-kernel Fourier neural operator for multiscale operator learning](https://arxiv.org/abs/2612.45564)
-- [KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning](https://arxiv.org/abs/2612.45743)
-- [Operator Approximation Methods for Nonlinear Filtering](https://arxiv.org/abs/2612.46039)
-- _…11 more_
+- [SailDSE: Selective and Adaptive Intervention with LLMs for Hardware Design Space Exploration](https://arxiv.org/abs/2612.47315)
 
-**Systems Design** (2)
+**Emerging Topics in SEIKM** (7)
 
-- [Reducing the expected cost of robot morphology-control co-design via progress-aware joint optimization](https://arxiv.org/abs/2612.46706)
-- [SurfaceGen: Surface-by-Surface Lens Design and Continuation with Ray-Tracing Feedback](https://arxiv.org/abs/2612.46196)
+- [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917)
+- [RASP: Recovery-Aware Scheduling and Planning for Mobile Manipulation under Task Insertion](https://arxiv.org/abs/2612.47916)
+- [A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot](https://arxiv.org/abs/2612.47760)
+- _…4 more_
 
-**Emerging Topics in SEIKM** (14)
+**SEIKM General** (1)
 
-- [BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224)
-- [Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning](https://arxiv.org/abs/2612.46278)
-- [RegICL: In-Context Robot Learning with Region-Level Retrieval](https://arxiv.org/abs/2612.46574)
-- _…11 more_
-
-**SEIKM General** (2)
-
-- [Optimization on Affine-Transversal Hilbert Submanifolds: Part II -- Applications to Inextensible Elastic Rods](https://arxiv.org/abs/2612.46651)
-- [A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation](https://arxiv.org/abs/2612.45861)
+- [QWSim: An Open-Source Framework for Quantum Transport and Operating-Domain Inverse Design of Quantum Cascade Lasers](https://arxiv.org/abs/2612.48780)
 
 <!-- SEIKM:LATEST:END -->
 
