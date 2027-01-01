@@ -17,52 +17,48 @@ It exists to do three things for the committee:
 
 <!-- SEIKM:LATEST:START -->
 
-### Latest issue — December 31, 2026
+### Latest issue — January 1, 2027
 
-**41** new papers across **7** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2026-12-31.md)
+**49** new papers across **6** topic areas · [read on the web](https://iscl-uconn.github.io/seikm-daily-papers/) · [markdown](digests/2027-01-01.md)
 
 **Informatics for Design and Manufacturing** (14)
 
-- [Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents](https://arxiv.org/abs/2612.48057)
-- [Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents](https://arxiv.org/abs/2612.47277)
-- [xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models](https://arxiv.org/abs/2612.47513)
+- [Arena-OM: Agent Harness for Ontology Matching Evaluation](https://arxiv.org/abs/2612.50420)
+- [Retrieval Is Not Enough: Rethinking Retrieval-Augmented Generation for Agentic High-Level Synthesis Optimization](https://arxiv.org/abs/2612.49805)
+- [Ontology World Models](https://arxiv.org/abs/2612.50332)
 - _…11 more_
 
-**Design, Simulation and Optimization for Advanced Manufacturing** (5)
+**Design, Simulation and Optimization for Advanced Manufacturing** (2)
 
-- [DeepONet-based robust topology optimization under uncertainty](https://arxiv.org/abs/2612.47875)
-- [Single-precision three-dimensional topology optimization in a web browser with WebGPU](https://arxiv.org/abs/2612.47596)
-- [Computational Design of Visuotactile Lattices](https://arxiv.org/abs/2612.47772)
-- _…2 more_
+- [A Generalized Finite-Element Formulation of Steady-State Power Flow Across Devices, Power Plants, and Recursive Subnetworks](https://arxiv.org/abs/2612.49967)
+- [Topology Optimized Integrated Silicon Nitride Mode Converters in Visible Range](https://arxiv.org/abs/2612.50327)
 
-**Digital Twins, Manufacturing Systems, and Supply Chains** (4)
+**Digital Twins, Manufacturing Systems, and Supply Chains** (8)
 
-- [Return on Technology: A TOGAF-Aligned Reference Architecture for AI-Enabled Digital Twins and Green Energy-as-a-Service](https://arxiv.org/abs/2612.47982)
-- [Beyond Raw Simulation FPS: Durable Multi-Solver Physics-State Production on Multi-GPU Nodes](https://arxiv.org/abs/2612.48625)
-- [DecoDLM: Decoupled Representations and Minimax Scheduling for Continuous Diffusion Language Models](https://arxiv.org/abs/2612.47820)
-- _…1 more_
+- [Localizing Numerical Failure Modes in Large Language Model-Based Fault Diagnosis for Predictive Maintenance: A Step-Level Evaluation Across Models](https://arxiv.org/abs/2612.50131)
+- [Turning Aerial LiDAR Surveys into Digital Twins for Model Training with Racine-Lidar-F](https://arxiv.org/abs/2612.50694)
+- [Decision-Dependent Calibration of Digital Twins: A Bilevel Formulation and a Trust-Region Method](https://arxiv.org/abs/2612.49529)
+- _…5 more_
 
-**Engineering Knowledge and Physics-Informed AI/ML** (9)
+**Engineering Knowledge and Physics-Informed AI/ML** (11)
 
-- [Learning complex magnetocrystalline anisotropy energy landscapes with physics-informed uncertainty-aware machine learning](https://arxiv.org/abs/2612.47590)
-- [BLEND-PINN: Bi-network Learning of Equation-wise Residual Weights for Hyperbolic Conservation and Balance Laws](https://arxiv.org/abs/2612.47922)
-- [AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing](https://arxiv.org/abs/2612.47605)
-- _…6 more_
+- [Physics-Informed Neural Network for Temperature Estimation of Liquid Cooled Multi-Chip Packages](https://arxiv.org/abs/2612.49637)
+- [AI-Based, Hybrid and Classical PDE Solvers for Porous-Media Flow in Petroleum Engineering: A Critical Systematic Review with Verified Case Studies](https://arxiv.org/abs/2612.51069)
+- [Neural Measure Spaces for Bayesian Inverse Problems in Infinite Dimensions](https://arxiv.org/abs/2612.49379)
+- _…8 more_
 
-**Systems Design** (1)
+**Emerging Topics in SEIKM** (11)
 
-- [SailDSE: Selective and Adaptive Intervention with LLMs for Hardware Design Space Exploration](https://arxiv.org/abs/2612.47315)
+- [SnakeVLA: A Vision-Language-Action Model for Snake Robots](https://arxiv.org/abs/2612.50583)
+- [docslab: human-robot interaction through documentation](https://arxiv.org/abs/2612.50845)
+- [Predicting and Ranking Participant Ratings in Physical Human-Robot Interaction](https://arxiv.org/abs/2612.49294)
+- _…8 more_
 
-**Emerging Topics in SEIKM** (7)
+**SEIKM General** (3)
 
-- [RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks](https://arxiv.org/abs/2612.47917)
-- [RASP: Recovery-Aware Scheduling and Planning for Mobile Manipulation under Task Insertion](https://arxiv.org/abs/2612.47916)
-- [A Modular and Auditable Policy-to-Controller Contract for Learned Residual Motion on Industry Robot](https://arxiv.org/abs/2612.47760)
-- _…4 more_
-
-**SEIKM General** (1)
-
-- [QWSim: An Open-Source Framework for Quantum Transport and Operating-Domain Inverse Design of Quantum Cascade Lasers](https://arxiv.org/abs/2612.48780)
+- [Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems](https://arxiv.org/abs/2612.49412)
+- [Microstructure polarization and the origin of the Bauschinger effect: insights from dislocation dynamics](https://arxiv.org/abs/2612.49407)
+- [Learning transferable aerodynamic laws across heterogeneous flapping-wing platforms: from simulation to a dynamically scaled robotic wing](https://arxiv.org/abs/2612.50116)
 
 <!-- SEIKM:LATEST:END -->
 
